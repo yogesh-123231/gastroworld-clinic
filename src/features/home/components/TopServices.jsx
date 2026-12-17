@@ -9,7 +9,7 @@ export default function TopServices({ heading, services }) {
         <SectionHeading {...heading} center className="mb-14" />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4">
           {services.map((s) => (
-            <div key={s.title} className="px-8 py-10 transition hover:shadow-card lg:px-[52px]">
+            <div key={s.title} className="px-8 py-10 service-card rounded-[3px] lg:px-[52px]">
               <span className={`${s.icon} mb-6 block text-[64px] leading-none text-link`} aria-hidden="true" />
               <h3 className="mb-2 text-[24px]">{s.title}</h3>
               <p className="mb-6">{s.text}</p>
@@ -19,7 +19,7 @@ export default function TopServices({ heading, services }) {
             </div>
           ))}
         </div>
-        <div className="mt-14 text-center"><Button href="/our-services/">See All Services</Button></div>
+        <div className="mt-14 text-center"><Button href="/our-services/" className="hover:bg-[#5B5B5E]">See All Services</Button></div>
       </div>
     </section>
   );

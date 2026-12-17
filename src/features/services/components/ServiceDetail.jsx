@@ -1,3 +1,4 @@
+import Reveal from '@/shared/components/ui/Reveal';
 import Image from 'next/image';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import Accordion from '@/shared/components/ui/Accordion';
@@ -10,7 +11,7 @@ function Intro({ image, listTitle, list, blocks }, name) {
   return (
     <div className="wrap grid items-start gap-10 py-16 lg:grid-cols-[2fr_3fr]">
       <div>
-        {image && <Image src={image} alt={name} width={800} height={800} priority className="h-auto w-full rounded-[3px]" />}
+        {image && <Reveal direction="left"><Image src={image} alt={name} width={800} height={800} priority className="h-auto w-full rounded-[3px]" /></Reveal>}
         {list.length > 0 && (
           <div className="mt-6">
             {listTitle && <h2 className="mb-3 text-[20px] text-brand">{listTitle}</h2>}
@@ -20,7 +21,7 @@ function Intro({ image, listTitle, list, blocks }, name) {
           </div>
         )}
       </div>
-      <div>{blocks.map((b, i) => <SectionHeading key={i} {...b} />)}</div>
+      <div>{blocks.map((b, i) => <Reveal direction="right" key={i}><SectionHeading {...b} /></Reveal>)}</div>
     </div>
   );
 }
@@ -44,7 +45,7 @@ export default function ServiceDetail({ data, name }) {
             return (
               <div key={i} className="wrap grid gap-8 pb-16 pt-8 md:grid-cols-2 lg:grid-cols-3">
                 {section.items.map((item) => (
-                  <div key={item.title}>
+                  <div key={item.title} className="service-type">
                     <h3 className="mb-3 text-[20px] text-brand">{item.title}</h3>
                     <span className={`${item.icon} mb-3 block text-[40px] leading-none text-link`} aria-hidden="true" />
                     <p>{item.text}</p>

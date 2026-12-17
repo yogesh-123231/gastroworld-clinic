@@ -7,7 +7,7 @@ export default function WhyChooseUs({ heading, features }) {
       <div className="mx-auto w-full max-w-[1310px] px-[15px]">
         <SectionHeading {...heading} center className="mb-14" />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {features.map((f) => <IconCard key={f.title} {...f} />)}
+          {features.map((f) => <IconCard key={f.title} {...f} whyChooseUs />)}
         </div>
       </div>
     </section>

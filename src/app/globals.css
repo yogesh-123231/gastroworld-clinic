@@ -6,6 +6,36 @@
   to { visibility: hidden; }
 }
 
+.service-card { transition: background-color .5s ease; }
+.service-card:hover { background-color: #2490EB; }
+.service-card:hover, .service-card:hover :is(h3, a, span) { color: white; }
+.service-card > span, .service-type > span { transition: transform .5s ease, color .5s ease; }
+.service-card:hover > span, .service-type:hover > span { transform: rotateY(180deg); }
+
+.case-card img { transform: scale(1.1); transition: transform .5s ease-in-out; }
+.case-card > span { transition: opacity .5s ease-in-out; }
+.case-card > .case-plus { transition-duration: .3s; }
+.case-plus > span { transition: background-color .5s ease-in-out; }
+.case-card > div { transition: bottom .5s ease-in-out, opacity .5s ease-in-out; }
+.case-card h3 { transition: color .5s ease-in-out; }
+.case-card:hover img { transform: scale(1.2); }
+.case-card:hover > span:first-of-type { opacity: .2; }
+.case-card:hover .case-plus { opacity: 1; }
+.case-card:is(:hover, :focus-visible) > div { bottom: 30px; opacity: 1; }
+@media (hover: none) {
+  .case-card > div { bottom: 30px; opacity: 1; }
+}
+
+@keyframes contact-bob {
+  from { transform: translateY(-8px); }
+  to { transform: translateY(-4px); }
+}
+.contact-box { transition: transform .3s ease-out; }
+.contact-box:hover {
+  transform: translateY(-8px);
+  animation: contact-bob 1.5s ease-in-out .3s infinite alternate;
+}
+
 @layer base {
   body { @apply bg-white font-body text-[15px] leading-[2] text-muted; }
   h1, h2, h3, h4, h5, h6 { @apply font-heading font-semibold leading-snug text-ink; }
@@ -14,7 +44,7 @@
 @layer components {
   .wrap { @apply mx-auto w-full max-w-wrap px-[15px]; }
   .wrap-wide { @apply mx-auto w-full max-w-wide px-[15px]; }
-  .btn { @apply inline-flex items-center justify-center gap-3 rounded-[3px] bg-brand px-[30px] py-[15px] font-heading text-[14px] font-semibold uppercase leading-none text-white transition hover:bg-head disabled:opacity-60; }
+  .btn { @apply inline-flex items-center justify-center gap-3 rounded-[3px] bg-brand px-[30px] py-[15px] font-heading text-[14px] font-semibold uppercase leading-none text-white transition hover:bg-ink hover:text-white disabled:opacity-60; }
   .field { @apply w-full rounded-[3px] border border-transparent bg-[#F4F5F9] px-4 py-3 text-[15px] text-head outline-none focus:border-brand; }
   .rich p { @apply mb-4; }
   .rich ul { @apply mb-4 list-disc pl-5; }

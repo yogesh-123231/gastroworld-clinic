@@ -1,3 +1,4 @@
+import Reveal from '@/shared/components/ui/Reveal';
 import Image from 'next/image';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import Button from '@/shared/components/ui/Button';
@@ -24,7 +25,7 @@ export default function AboutPage() {
       <PageBanner title="About Us" />
       <section className="py-16">
         <div className="wrap grid items-center gap-10 lg:grid-cols-2">
-          <Image src={data.introImage} alt="Dr Manoj Kolhe performing an endoscopy" width={700} height={1170} className="h-auto w-full rounded-[3px]" />
+          <Reveal direction="left"><Image src={data.introImage} alt="Dr Manoj Kolhe performing an endoscopy" width={700} height={1170} className="h-auto w-full rounded-[3px]" /></Reveal>
           <div>
             <SectionHeading {...data.intro} />
             <SectionHeading {...data.introMore} />
@@ -34,7 +35,7 @@ export default function AboutPage() {
       </section>
       <section className="bg-slate py-16 text-white/80">
         <div className="wrap grid items-center gap-10 lg:grid-cols-2">
-          <Image src={specialist.image} alt={specialist.title} width={900} height={730} className="h-auto w-full rounded-[3px]" />
+          <Reveal direction="right"><Image src={specialist.image} alt={specialist.title} width={900} height={730} className="h-auto w-full rounded-[3px]" /></Reveal>
           <div>
             <span className="font-heading text-[14px] font-bold uppercase text-brand">{specialist.eyebrow}</span>
             <h2 className="mb-4 text-[30px] text-white">{specialist.title}</h2>

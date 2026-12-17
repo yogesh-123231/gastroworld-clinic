@@ -1,3 +1,4 @@
+import Reveal from '@/shared/components/ui/Reveal';
 import Image from 'next/image';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import SectionHeading from '@/shared/components/ui/SectionHeading';
@@ -13,7 +14,10 @@ export default function CaseStudyDetail() {
         <div className="wrap">
           <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
             <div className="space-y-4">
-              {data.images.map((src) => <Image key={src} src={src} alt="Imaging from the Timely Intervention case" width={800} height={600} className="h-auto w-full rounded-[3px]" />)}
+              {data.images.map((src, index) => {
+                const image = <Image src={src} alt="Imaging from the Timely Intervention case" width={800} height={600} className="h-auto w-full rounded-[3px]" />;
+                return index === 0 ? <Reveal key={src} direction="left">{image}</Reveal> : <div key={src}>{image}</div>;
+              })}
             </div>
             {/* TODO(client): this project info is placeholder text on the live site. */}
             <div>

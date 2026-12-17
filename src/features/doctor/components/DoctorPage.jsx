@@ -1,3 +1,4 @@
+import Reveal from '@/shared/components/ui/Reveal';
 import Image from 'next/image';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import SectionHeading from '@/shared/components/ui/SectionHeading';
@@ -12,8 +13,8 @@ export default function DoctorPage() {
       <PageBanner title="Dr Manoj Kolhe" />
       <section className="bg-soft py-16">
         <div className="wrap grid items-center gap-10 lg:grid-cols-[2fr_3fr]">
-          <Image src={data.image} alt="Dr Manoj Kolhe" width={700} height={780} priority className="h-auto w-full rounded-[3px]" />
-          <div>
+          <Reveal direction="left"><Image src={data.image} alt="Dr Manoj Kolhe" width={700} height={780} priority className="h-auto w-full rounded-[3px]" /></Reveal>
+          <Reveal direction="right">
             <SectionHeading {...data.intro} />
             <ul className="space-y-3">
               {data.contacts.map((c) => (
@@ -29,7 +30,7 @@ export default function DoctorPage() {
                 <li key={s.label}><a href={s.href || undefined} aria-label={s.label} target="_blank" rel="noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-brand shadow-card"><span className={s.icon} aria-hidden="true" /></a></li>
               ))}
             </ul>
-          </div>
+          </Reveal>
         </div>
       </section>
       <section className="py-16">

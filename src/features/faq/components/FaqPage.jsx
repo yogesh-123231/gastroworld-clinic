@@ -1,3 +1,4 @@
+import Reveal from '@/shared/components/ui/Reveal';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import Accordion from '@/shared/components/ui/Accordion';
 import CtaBand from '@/shared/components/ui/CtaBand';
@@ -11,10 +12,10 @@ export default function FaqPage() {
     <>
       <PageBanner title="FAQ" />
       <section className="py-16">
-        <div className="wrap">
+        <Reveal direction="right" className="wrap">
           <SectionHeading {...data.heading} center className="mb-10" />
           <Accordion items={data.items} />
-        </div>
+        </Reveal>
       </section>
       <CtaBand {...data.cta} />
       <TestimonialSection heading={data.testimonialHeading} />

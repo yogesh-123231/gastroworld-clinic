@@ -9,7 +9,7 @@ export default function AboutClinic({ about }) {
         <DoctorCard />
         <div>
           <SectionHeading {...about} tone="blue" />
-          <Button href="/about-us/" className="mt-8">Read More</Button>
+          <Button href="/about-us/" className="mt-8 hover:bg-[#5B5B5E]">Read More</Button>
         </div>
       </div>
     </section>
