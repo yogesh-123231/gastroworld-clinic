@@ -1,0 +1,26 @@
+[
+  {
+    "icon": "flaticon-care",
+    "value": "5000",
+    "suffix": "+",
+    "label": "Happy Patients"
+  },
+  {
+    "icon": "ion ion-android-star-half",
+    "value": "5",
+    "suffix": "*",
+    "label": "Rating"
+  },
+  {
+    "icon": "flaticon-medicine",
+    "value": "5000",
+    "suffix": "+",
+    "label": "Endoscopy Procedures Done"
+  },
+  {
+    "icon": "flaticon-doctor-1",
+    "value": "10",
+    "suffix": "+",
+    "label": "Years of Experience"
+  }
+]

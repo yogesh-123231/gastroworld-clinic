@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Endo ultrasound – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/Untitled-design-72.jpg",
+      "listTitle": "effect on body part",
+      "list": [
+        "Esophagus",
+        "Stomach",
+        "Pancreas",
+        "Gallbladder and Bile Ducts"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Endoscopic Ultrasound (EUS): A Cutting-Edge Tool for Gastrointestinal Diagnostics and Treatment",
+          "title": "What is Endo Ultrasound ?",
+          "text": [
+            "Endoscopic ultrasound (EUS) is a minimally invasive procedure that combines endoscopy and ultrasound to provide detailed images of the gastrointestinal tract and surrounding organs. It involves inserting a thin, flexible tube with an ultrasound transducer at its tip into the esophagus, stomach, or rectum. The transducer emits high-frequency sound waves that bounce off tissues and create real-time images, allowing the physician to visualize the structure and abnormalities of the digestive system."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "EUS is commonly used to evaluate conditions such as esophageal cancer, stomach ulcers, pancreatic cysts, and bile duct stones. It can also help guide biopsies, where small tissue samples are taken for further analysis. Compared to traditional endoscopy, EUS provides more precise and detailed images, enabling earlier detection and more accurate diagnosis of gastrointestinal diseases. Additionally, EUS can be used for therapeutic interventions, such as drainage of pancreatic cysts or placement of stents to relieve blockages in the digestive tract."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Endo Ultrasound",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-x-ray",
+          "title": "Radial EUS",
+          "text": "Utilizes a radial-scanning probe inserted into the gastrointestinal tract to provide cross-sectional images. Used for evaluating the esophagus, stomach, duodenum, and pancreas.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-first-aid-box",
+          "title": "Linear EUS",
+          "text": "IBD encompasses conditions like Crohn’s disease and ulcerative colitis, characterized by chronic inflammation of the digestive tract. Symptoms include abdominal pain, diarrhea, rectal bleeding, fatigue, and weight loss. IBD can lead to complications such as bowel strictures, fistulas, and increased risk of colon cancer.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription",
+          "title": "Intraductal EUS",
+          "text": "Uses a miniaturized probe inserted into the pancreatic or bile ducts to visualize the lumen and surrounding structures. Useful for diagnosing and treating conditions such as pancreatic cancer and bile duct stones.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-ct-scan",
+          "title": "EUS-Guided Enteroscopy",
+          "text": "Extends the reach of the endoscope beyond the duodenum, allowing visualization and treatment of the small intestine for conditions such as Crohn’s disease, tumors, or bleeding.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Therapeutic Endo Ultrasound",
+          "text": "Therapeutic Endoscopic Ultrasound (EUS) represents a cutting-edge approach in gastroenterological care, seamlessly merging diagnostic imaging with targeted therapeutic interventions. This advanced technique utilizes high-resolution ultrasound to navigate within the digestive tract, enabling precise visualization of lesions, tumors, and abnormalities.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "EUS with Fine Needle Aspiration (EUS-FNA)",
+          "text": "Used to collect tissue samples from suspected lesions in the gastrointestinal tract, pancreas, or surrounding organs.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Endoscopic Retrograde Cholangiopancreatography (ERCP)",
+          "text": "It involves the insertion of an endoscope through the mouth and into the duodenum to visualize the bile ducts and pancreatic duct, followed by interventions such as stone removal, stent placement, or stricture dilation.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Endoscopic Ultrasound-Guided Fine Needle Aspiration (EUS-FNA)",
+          "text": "The endoscope equipped with an ultrasound probe to visualize the lesion and guide the insertion of a fine needle for aspiration, aiding in the diagnosis of pancreatic masses, lymph nodes, and submucosal lesions.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Endoscopic Ultrasound-Guided Cystogastrostomy (EUS-CGE)",
+          "text": "It is a therapeutic procedure performed to drain pancreatic pseudocysts or other cystic lesions using endoscopic ultrasound guidance. It involves creating a communication between the cyst and the stomach",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Endoscopic Ultrasound-Guided Choledochoduodenostomy (EUS-CDS)",
+          "text": "EUS-CDS is a minimally invasive procedure used to bypass biliary obstructions by creating a new route for bile drainage from the bile duct to the duodenum.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "EUS Guided Celiac Plexus Block",
+          "text": "EUS-guided celiac plexus block is a therapeutic procedure used to alleviate chronic abdominal pain caused by conditions such as pancreatic cancer or chronic pancreatitis.It is commonly performed to palliate symptoms and improve quality of life in patients.",
+          "href": null
+        },
+        {
+          "icon": "",
+          "title": "Endoscopic Ultrasound-Guided Stent Placement",
+          "text": "EUS-guided stent placement is a minimally invasive procedure used to relieve obstructions in the gastrointestinal tract or biliary system by inserting a stent under endoscopic ultrasound guidance.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Comman Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is Endo Ultrasound?",
+          "a": "<p> Endo Ultrasound, also known as Endoscopic Ultrasound (EUS), is a minimally invasive diagnostic procedure that combines endoscopy and ultrasound technology. It involves the insertion of a thin, flexible tube called an endoscope, which has an ultrasound transducer at its tip, into the patient’s digestive tract. This allows for detailed imaging of the internal organs and structures, including the pancreas, bile duct, and lymph nodes. </p>"
+        },
+        {
+          "q": "What are the uses of Endo Ultrasound?",
+          "a": "<p> Endo Ultrasound is primarily used to diagnose and stage gastrointestinal and pancreatic diseases, such as tumors, cysts, and inflammation. It can also be used to guide biopsies, drain fluid from cysts or abscesses, and assess the response to treatment.</p>"
+        },
+        {
+          "q": "How is Endo Ultrasound performed?",
+          "a": "<p> Before the procedure, the patient is given a sedative to help them relax. The endoscope is then inserted through the mouth or rectum, depending on the area being examined. The ultrasound transducer at the end of the endoscope emits sound waves that create detailed images of the internal organs and structures. These images are displayed on a monitor for the physician to interpret. </p>"
+        },
+        {
+          "q": "What are the risks associated with Endo Ultrasound?",
+          "a": "<p> Endo Ultrasound is generally considered a safe procedure. However, as with any medical procedure, there are some risks, including:– Reaction to sedation– Infection– Bleeding– Perforation of the gastrointestinal tract– Pancreatitis (in cases where the pancreas is examined) </p>"
+        },
+        {
+          "q": "How should I prepare for an Endo Ultrasound?",
+          "a": "<p> Before the procedure, your doctor will provide specific instructions. Generally, you will be asked to:– Fast for 6-8 hours before the procedure– Stop taking certain medications, such as blood thinners, before the procedure– Arrange for someone to drive you home after the procedure, as you will be sedated </p>"
+        }
+      ]
+    }
+  ]
+}

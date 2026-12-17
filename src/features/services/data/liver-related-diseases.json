@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Liver related diseases – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/liver.png",
+      "listTitle": "effect on body part",
+      "list": [
+        "Esophageal Varices",
+        "Gastropathy",
+        "Hepatic Encephalopathy",
+        "Malnutrition"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Liver Related Diseases",
+          "title": "What are Liver Related Diseases ?",
+          "text": [
+            "The liver is a vital organ that plays a crucial role in various bodily functions, including detoxification, metabolism, and bile production. When the liver is compromised, it can lead to a range of diseases that can have significant health implications. Liver-related diseases encompass a wide spectrum of conditions, from acute infections to chronic liver damage and cirrhosis."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "Acute liver diseases are characterized by a sudden onset of symptoms and inflammation of the liver. Viral hepatitis, caused by viruses such as hepatitis A, B, and C, is a common cause of acute liver disease. Other causes include alcohol-induced hepatitis, autoimmune hepatitis, and drug-induced liver injury. Acute liver diseases can range in severity from mild to life-threatening, and prompt medical attention is essential for proper diagnosis and treatment."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Liver Related Diseases",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-medical",
+          "title": "Hepatitis",
+          "text": "Hepatitis refers to inflammation of the liver and can be caused by viral infections (hepatitis A, B, C, D, and E), as well as non-viral factors such as excessive alcohol consumption, certain medications, toxins, and autoimmune conditions.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-virus",
+          "title": "Cirrhosis",
+          "text": "Cirrhosis is a late stage of scarring (fibrosis) of the liver caused by long-term liver damage. It can result from various causes, including chronic alcohol abuse, viral hepatitis, non-alcoholic fatty liver disease (NAFLD), and autoimmune liver diseases.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-ct-scan",
+          "title": "Fatty liver disease",
+          "text": "a condition characterized by excessive fat accumulation in the liver, unrelated to alcohol consumption. It encompasses a spectrum of liver abnormalities, ranging from simple fatty liver (steatosis) to non-alcoholic steatohepatitis (NASH), which involves liver inflammation and may progress to fibrosis, cirrhosis, and liver cancer over time.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-coronavirus",
+          "title": "Liver cancer",
+          "text": "Liver cancer can be primary (originating in the liver) or secondary (metastatic, spreading from other organs). Hepatocellular carcinoma (HCC) is the most common type of primary liver cancer and often develops in individuals with underlying liver disease, such as chronic hepatitis B or C infection, cirrhosis, or NAFLD.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription",
+          "title": "Autoimmune Liver Diseases",
+          "text": "Autoimmune liver diseases, including autoimmune hepatitis, primary biliary cholangitis (PBC), and primary sclerosing cholangitis (PSC), occur when the body’s immune system mistakenly attacks the liver cells or bile ducts, leading to inflammation, scarring, and impaired liver function.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Hemochromatosis",
+          "text": "Hemochromatosis is a genetic disorder characterized by excessive iron absorption and accumulation in various organs, including the liver. Over time, the excess iron deposition in the liver can cause liver damage, leading to inflammation, fibrosis, cirrhosis, and an increased risk of liver cancer.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Liver Biopsy",
+          "text": "A procedure where a small sample of liver tissue is removed and examined under a microscope to assess liver health and diagnose conditions like cirrhosis and hepatitis.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Liver Ultrasound",
+          "text": "A non-invasive imaging technique that uses sound waves to create images of the liver, gallbladder, and surrounding structures to detect abnormalities, such as cysts, tumors, and inflammation.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Liver Function Tests",
+          "text": "Blood tests that measure the levels of certain liver enzymes, bilirubin, and other substances to assess liver function and detect liver damage or dysfunction. which focuses on addressing issues.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Liver Fibroscan",
+          "text": "A non-invasive procedure that uses ultrasound to measure the stiffness of the liver, which can indicate the presence of fibrosis or scarring.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Hepatitis B and C Treatment",
+          "text": "Medications and therapies to manage viral hepatitis infections, including antiviral drugs, immunomodulators, and liver transplantation in severe cases.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Cirrhosis Management",
+          "text": "Treatment plans that focus on slowing the progression of cirrhosis, managing complications, and reducing the risk of liver failure, including medications.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Comman Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What are the common symptoms of liver disease?",
+          "a": "<p> Common symptoms of liver disease include fatigue, jaundice (yellowing of the skin and eyes), abdominal pain and swelling, nausea, vomiting, loss of appetite, dark urine, pale stools, itching, and easy bruising or bleeding. </p>"
+        },
+        {
+          "q": "What causes liver disease?",
+          "a": "<p> Liver disease can be caused by various factors, including viral infections (such as hepatitis A, B, and C), excessive alcohol consumption, non-alcoholic fatty liver disease (NAFLD), autoimmune disorders (like autoimmune hepatitis and primary biliary cholangitis), genetic conditions (such as hemochromatosis and Wilson’s disease), certain medications, toxins, and metabolic disorders. </p>"
+        },
+        {
+          "q": "How is liver disease diagnosed?",
+          "a": "<p> Diagnosis of liver disease typically involves a combination of medical history assessment, physical examination, blood tests (such as liver function tests and viral hepatitis markers), imaging studies (such as ultrasound, CT scan, or MRI), and sometimes liver biopsy to evaluate liver tissue under a microscope. </p>"
+        },
+        {
+          "q": "What are the treatment options for liver disease?",
+          "a": "<p> Treatment for liver disease depends on the underlying cause and severity of the condition. Options may include lifestyle modifications (such as diet and exercise), medications (such as antiviral drugs for hepatitis, immunosuppressants for autoimmune liver diseases, and medications to manage symptoms), interventional procedures (such as TIPS for portal hypertension or liver transplantation for end-stage liver disease), and supportive therapies (such as nutritional support and counseling). </p>"
+        },
+        {
+          "q": "What are the treatment options for gastroenterology diseases?",
+          "a": "<p> Treatment options may include medications (e.g., antibiotics, immunosuppressants), dietary modifications, lifestyle changes, procedures (e.g., endoscopy, surgery), and supportive care tailored to the specific condition and individual needs. </p>"
+        }
+      ]
+    }
+  ]
+}

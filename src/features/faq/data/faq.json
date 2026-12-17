@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "FAQ – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "heading": {
+    "eyebrow": "Explore Common Queries",
+    "title": "Answers to Your Questions",
+    "text": []
+  },
+  "items": [
+    {
+      "q": "What services does Gastroworld Clinic offer?",
+      "a": "<p> Gastroworld Clinic offers comprehensive care for gastrointestinal diseases, specializing in treatments for conditions affecting the liver, pancreas, and digestive tract. Led by Dr. Manoj Kolhe, our clinic provides services such as ERCP (Endoscopic Retrograde Cholangiopancreatography), CBD (Common Bile Duct) and PD (Pancreatic Duct) stenting, and enteral stenting for various narrowings or malignancies in the esophagus, duodenum, and colon. </p>"
+    },
+    {
+      "q": "Why should I choose Dr. Manoj Kolhe at Gastroworld Clinic for my gastroenterological needs?",
+      "a": "<p> Dr. Manoj Kolhe is recognized as one of the best Gastroenterologists, Hepatologists, and Therapeutic Endoscopists in the region. With expertise in advanced procedures like ERCP and stent placement, coupled with a compassionate approach to patient care, Dr. Kolhe ensures the highest standard of treatment for his patients. </p>"
+    },
+    {
+      "q": "How can I schedule an appointment with Dr. Manoj Kolhe at Gastroworld Clinic?",
+      "a": "<p> Scheduling an appointment with Dr. Manoj Kolhe at Gastroworld Clinic is simple. You can either call our clinic directly during office hours to book a consultation or utilize our online appointment booking system available on our website. </p>"
+    },
+    {
+      "q": "Does Gastroworld Clinic accept health insurance?",
+      "a": "<p> Yes, Gastroworld Clinic accepts various health insurance plans. We recommend contacting our administrative staff or your insurance provider to verify coverage for gastroenterology services. </p>"
+    },
+    {
+      "q": "Is Gastroworld Clinic equipped with advanced technology for diagnostic and therapeutic procedures?",
+      "a": "<p> Yes, Gastroworld Clinic is equipped with state-of-the-art technology and facilities necessary for performing advanced diagnostic and therapeutic procedures in gastroenterology. Our commitment to utilizing the latest medical advancements ensures optimal outcomes for our patients. </p>"
+    }
+  ],
+  "cta": {
+    "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+    "button": "Make Appointment",
+    "href": "/appointments/"
+  },
+  "testimonialHeading": {
+    "eyebrow": "Our Client Say",
+    "title": "Testimonial",
+    "text": []
+  },
+  "blogHeading": {
+    "eyebrow": "our blog",
+    "title": "See Our Latest Blog",
+    "text": []
+  }
+}

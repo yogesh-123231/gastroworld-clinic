@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Common Gastro illness diet – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/nutrients-12-02693-g001-1536x1175.png",
+      "listTitle": "Health Precautions",
+      "list": [
+        "Stay hydrated with clear fluids.",
+        "Avoid solid foods initially, then gradually introduce bland foods.",
+        "Avoid dairy products, caffeine, and alcohol.",
+        "Get plenty of rest."
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Common Gastrointestinal Illness Diet",
+          "title": "What is Common Gastro Illness Diet?",
+          "text": [
+            "Gastrointestinal illnesses, such as diarrhea, vomiting, and food poisoning, can disrupt the digestive system, causing discomfort and dehydration. To aid recovery and minimize symptoms, it is crucial to follow a specific diet that supports gut health and provides essential nutrients. The common gastrointestinal illness diet focuses on bland, easily digestible foods that help restore electrolyte balance and prevent further irritation."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "The diet includes clear liquids, such as water, electrolyte solutions, and broth, which help rehydrate and replenish lost electrolytes. Bland foods, such as crackers, rice, bananas, and applesauce, are gentle on the stomach and provide essential carbohydrates without exacerbating symptoms. Yogurt, with its probiotics, can help restore gut flora balance, while lean proteins, such as grilled chicken or fish, provide essential amino acids. Avoid processed foods, spicy dishes, caffeine, and alcohol, as these can worsen gastrointestinal distress."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Common Gastro illness Diet",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "fas fa-shopping-basket",
+          "title": "BRAT Diet",
+          "text": "The BRAT diet stands for Bananas, Rice, Applesauce, and Toast. This diet is often recommended for individuals suffering from gastrointestinal issues such as diarrhea, nausea, or vomiting. These foods are bland, low in fiber, and easy to digest, which can help soothe an upset stomach.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-report",
+          "title": "Low-Fiber Diet",
+          "text": "A low-fiber diet is often recommended for individuals with gastrointestinal issues such as diverticulitis, inflammatory bowel disease, or irritable bowel syndrome. Foods that are low in fiber include white bread, white rice, canned or cooked fruits without skin, and well-cooked vegetables.",
+          "href": null
+        },
+        {
+          "icon": "fas fa-wine-bottle",
+          "title": "Low-Fat Diet",
+          "text": "A low-fat diet is often recommended for individuals with gastrointestinal issues such as gallbladder disease, pancreatitis, or gastroesophageal reflux disease (GERD). Foods that are low in fat include lean meats, fish, skinless poultry, low-fat dairy products, and plenty of fruits and vegetables.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription",
+          "title": "Low-Residue Diet",
+          "text": "A low-residue diet is often recommended for individuals with gastrointestinal issues such as inflammatory bowel disease, diverticulitis, or bowel obstruction. Foods that are low in residue include refined grains, well-cooked vegetables, and lean proteins.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical",
+          "title": "Gluten-Free Diet",
+          "text": "A gluten-free diet is often recommended for individuals with celiac disease or gluten sensitivity. This diet involves avoiding foods that contain gluten, such as wheat, barley, and rye.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Lactose-Free Diet",
+          "text": "A lactose-free diet is often recommended for individuals with lactose intolerance. This diet involves avoiding foods that contain lactose, such as milk, cheese, and ice cream.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "fas fa-shopping-basket",
+          "title": "Dietary Modifications",
+          "text": "Personalized dietary recommendations based on individual symptoms and intolerances Elimination diets to identify and remove trigger foods Nutrient-rich diets to support gut health and function",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical",
+          "title": "Probiotics and Prebiotics",
+          "text": "Probiotics, beneficial bacteria, and prebiotics, fiber that supports their growth, work together to restore the balance of gut microbiota. This balance is crucial for optimal gastrointestinal health.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-report",
+          "title": "Medical Nutrition Therapy",
+          "text": "Our Nutritionist provided medical-grade nutritional formulas tailored to specific gastrointestinal conditions Specialized diets for malabsorption, inflammatory bowel disease, and other conditions",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Enzyme Supplementation",
+          "text": "Supplements containing digestive enzymes to aid in the breakdown and absorption of nutrients Can improve symptoms of gas, bloating, and indigestion",
+          "href": null
+        },
+        {
+          "icon": "fas fa-shopping-basket",
+          "title": "Specialize Diet",
+          "text": "Gastroworld Clinic Nutritionist team provide precision meal plans to personalized guidance, embark on a journey towards vibrant well-being and culinary delight.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription-1",
+          "title": "Medication",
+          "text": "Gastroworld Clinic Team prescript medications to manage specific symptoms, such as: Antacids to neutralize stomach acid Anti-diarrheal medications to control diarrhea.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Common Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is a gastro illness diet?",
+          "a": "<p> A gastro illness diet is a dietary plan designed to help individuals recover from gastrointestinal illnesses, such as food poisoning, stomach flu, or gastroenteritis. This diet typically includes foods that are easy to digest, provide essential nutrients, and help to soothe the digestive system. </p>"
+        },
+        {
+          "q": "What foods should I avoid on a gastro illness diet?",
+          "a": "<p> During a gastro illness, it’s best to avoid foods that are hard to digest, high in fat, or spicy. These foods can irritate the stomach and intestines, prolonging the recovery process. Some foods to avoid include:– Fatty or fried foods– Dairy products (except for yogurt)– Spicy foods– High-fiber foods (such as whole grains, raw vegetables, and fruits with skin)– Alcohol and caffeine– Carbonated beverages </p>"
+        },
+        {
+          "q": "What foods should I include in a gastro illness diet?",
+          "a": "<p> A gastro illness diet should consist of foods that are easy to digest and provide essential nutrients. Some recommended foods include:– Bland, low-fiber carbohydrates (such as white rice, white bread, and crackers)– Lean proteins (such as chicken, turkey, or tofu)– Cooked, soft vegetables (such as carrots, green beans, and squash)– Ripe bananas and other soft, easy-to-digest fruits– Clear broths and soups– Yogurt with live and active cultures– Herbal teas (such as ginger or peppermint) </p>"
+        },
+        {
+          "q": "How long should I follow a gastro illness diet?",
+          "a": "<p> The duration of a gastro illness diet depends on the severity and duration of the illness. In general, it’s recommended to follow a gastro illness diet until symptoms subside, which can take anywhere from a few days to a week. If symptoms persist or worsen, consult a healthcare professional.</p>"
+        },
+        {
+          "q": "Can I drink water on a gastro illness diet?",
+          "a": "<p> Yes, it’s essential to stay hydrated during a gastro illness. Drink plenty of water, clear broths, and herbal teas to replace fluids lost due to vomiting or diarrhea. Avoid sugary drinks, as they can worsen diarrhea. </p>"
+        }
+      ]
+    }
+  ]
+}

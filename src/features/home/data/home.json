@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "slides": [
+    {
+      "eyebrow": "Expert Care",
+      "title": "Your Digestive Health Experts",
+      "text": "Trust our expertise for personalized care and comprehensive solutions for all your digestive health needs.",
+      "image": "/images/hero/28149019_7417915_Mesa-de-trabajo-1.png"
+    },
+    {
+      "eyebrow": "Advanced Procedures",
+      "title": "Precision Endoscopic Solutions",
+      "text": "Experience advanced endoscopic procedures at Gastroworld Clinic, utilizing cutting-edge technology and Dr. Kolhe's expertise to diagnose and treat digestive disorders with precision and efficiency.",
+      "image": "/images/hero/29128084_2202.i105.008.F.m005.c9.scan-diagnostic-Converted-01.jpg"
+    },
+    {
+      "eyebrow": "Holistic Wellness",
+      "title": "Nourishing Your Well-being",
+      "text": "Beyond medical treatments, we offer personalized nutritional counseling and comprehensive care to enhance your overall health and vitality.",
+      "image": "/images/hero/Nutritional-Counselling.jpg"
+    },
+    {
+      "eyebrow": "Personalized Approach",
+      "title": "Your Path to Wellness Starts Here",
+      "text": "Experience a personalized approach to digestive health at Gastroworld Clinic. Dr. Manoj Kolhe and our dedicated team prioritize your individual needs, crafting tailored treatment plans to guide you towards optimal wellness and improved quality of life.",
+      "image": "/images/hero/25878621_7152089-ai-e1716561457100.jpg"
+    }
+  ],
+  "about": {
+    "eyebrow": "About",
+    "title": "Gastroworld Clinic",
+    "text": [
+      "Welcome to Gastroworld Clinic, where exceptional care meets unparalleled expertise in gastrointestinal health. Spearheaded by the distinguished Dr. Manoj Kolhe, revered as the preeminent Gastroenterologist, Hepatologist (LIVER SPECIALIST), and Therapeutic Endoscopist across Nigdi, Ravet, Chikhali, Pimpri Chinchwad, and Pune, our clinic is dedicated to redefining standards of digestive care. With a commitment to excellence ingrained in our ethos, Gastroworld Clinic offers a comprehensive suite of services, including consultations, advanced endoscopic procedures, day care GI interventions, and personalized nutritional counseling. Dr. Kolhe's visionary leadership ensures that each patient receives not only world-class medical attention but also compassionate support throughout their journey towards digestive wellness."
+    ]
+  },
+  "servicesHeading": {
+    "eyebrow": "Our Services",
+    "title": "Explore Our Top Services",
+    "text": []
+  },
+  "services": [
+    {
+      "icon": "flaticon-examination",
+      "title": "Consultation",
+      "text": "Our health care consultation service blends expertise with empathy, ensuring every patient feels heard and understood.",
+      "href": "/consultation/"
+    },
+    {
+      "icon": "flaticon-ct-scan",
+      "title": "Endoscopic Procedures",
+      "text": "We offers premier endoscopic procedures, ensuring precise diagnoses and effective treatments for disorders.",
+      "href": "/endoscopic-procedures/"
+    },
+    {
+      "icon": "flaticon-care",
+      "title": "Day Care GI Procedures",
+      "text": "Gastroworld Clinic, we specialize in providing advanced day care gastrointestinal procedures.",
+      "href": "/day-care-gi-procedures/"
+    },
+    {
+      "icon": "flaticon-medical-prescription",
+      "title": "Nutritional Counselling",
+      "text": "Our Nutritional counseling Service plays a crucial role in managing gastroenterology diseases by providing dietary.",
+      "href": "/nutritional-counselling/"
+    }
+  ],
+  "featuresHeading": {
+    "eyebrow": "Our Features",
+    "title": "Why Choose Us",
+    "text": []
+  },
+  "features": [
+    {
+      "icon": "flaticon-doctor-1",
+      "title": "Expert Leadership",
+      "text": "The Gastroworld Team has extensive experience and expertise. patients can trust in receiving top-notch care in a Clinic.",
+      "href": null
+    },
+    {
+      "icon": "fas fa-award",
+      "title": "Comprehensive Services",
+      "text": "In Gastroworld Clinic we are provide from routine check-ups to advanced therapeutic procedures are available to the paitent.",
+      "href": null
+    },
+    {
+      "icon": "ion ion-ios-gear-outline",
+      "title": "Cutting-edge Technology",
+      "text": "Gastroworld Clinic is Equipped with state-of-the-art technology and facilities. It make Gastroworld unique from other Clinics.",
+      "href": null
+    },
+    {
+      "icon": "fas fa-sync-alt",
+      "title": "Personalized Care",
+      "text": "Team develop personalized treatment plans tailored to their specific condition and lifestyle.",
+      "href": null
+    },
+    {
+      "icon": "fas fa-handshake",
+      "title": "Empathetic Approach",
+      "text": "In Gastroworld Clinic Patients are treated with empathy, respect, and dignity throughout their journey.",
+      "href": null
+    },
+    {
+      "icon": "ion ion-location",
+      "title": "Convenient Location",
+      "text": "Gastroworld Clinic offers a most convenient location like Pimpri for patients in the surrounding areas.",
+      "href": null
+    }
+  ],
+  "specialist": {
+    "eyebrow": "Our Specialist",
+    "title": "DR Manoj Kolhe",
+    "text": [
+      "Dr Manoj Kolhe is the Best Gastroenterologist,Hepatologist (LIVER SPECIALIST) and Therapeutic Endoscopist in Nigdi,Ravet,Chikhali,Pimpri Chinchwad and Pune.. His expertise is ERCP, CBD and PD stenting , Enteral stenting for esophageal, duodenal, colonic narrowing/malignancy. He has profound experience with esophageal, anorectal manometry and biofeedback therapy."
+    ]
+  },
+  "journey": {
+    "title": "\"Embark on Your Journey to Digestive Wellness\"",
+    "text": "Our comprehensive services and personalized approach ensure that your digestive health needs are met with excellence and care. Take the first step towards a healthier you today.\"",
+    "button": "Book Appointment",
+    "image": "/images/home/Doctors.jpg"
+  },
+  "testimonialHeading": {
+    "eyebrow": "Our Client Say",
+    "title": "Testimonial",
+    "text": []
+  },
+  "caseHeading": {
+    "eyebrow": "Our Case studies",
+    "title": "Explore Our Top Case Studies",
+    "text": []
+  },
+  "blogHeading": {
+    "eyebrow": "our blog",
+    "title": "See Our Latest Blog",
+    "text": []
+  },
+  "contactHeading": {
+    "eyebrow": "Contact",
+    "title": "Get In Touch With Us",
+    "text": [
+      "\"Reach out today and let's prioritize your digestive wellness together.\""
+    ]
+  }
+}

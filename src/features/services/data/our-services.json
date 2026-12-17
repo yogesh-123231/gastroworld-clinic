@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Our Services – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "image": "/images/services/indian-patient-care-2.avif",
+  "intro": {
+    "eyebrow": "Top Services",
+    "title": "Gastroworld Clinic: Top Services for Digestive Health",
+    "text": [
+      "Gastroworld Clinic is a leading medical facility specializing in the diagnosis and treatment of digestive disorders. Our team of experienced gastroenterologists provides comprehensive care for a wide range of conditions."
+    ]
+  },
+  "heading": {
+    "eyebrow": "Services",
+    "title": "Our Top Services",
+    "text": [
+      "Gastroworld Clinic is a leading medical facility specializing in the diagnosis and treatment of digestive disorders. Our team of experienced gastroenterologists provides comprehensive care for a wide range of conditions."
+    ]
+  },
+  "tabs": [
+    {
+      "label": "Consultation",
+      "icon": "flaticon-consulting",
+      "image": "/images/services/Untitled-design-65.jpg",
+      "title": "Comprehensive Gastrointestinal Treatment Consultation",
+      "html": "<p>A thorough consultation to diagnose and treat gastrointestinal disorders, providing personalized care and tailored treatment plans.</p><ul><li>Expert evaluation of symptoms and medical history.</li><li>Detailed physical examination and diagnostic testing.</li><li>Individualized treatment plans based on the underlying cause.</li><li>Comprehensive management of gastrointestinal conditions, including ulcers, GERD, and Crohn’s disease.</li><li>Personalized dietary and lifestyle recommendations.</li><li>Follow-up care and monitoring to ensure optimal outcomes.</li></ul>",
+      "href": "/consultation/",
+      "reverse": false
+    },
+    {
+      "label": "Endoscopic procedures",
+      "icon": "flaticon-health-insurance",
+      "image": "/images/services/Untitled-design-67.jpg",
+      "title": "Endoscopic Procedures: Minimally Invasive Treatment Options",
+      "html": "<p>Endoscopic procedures utilize thin, flexible instruments with cameras to diagnose and treat a wide range of medical conditions without the need for major surgery. These minimally invasive techniques offer numerous benefits, including reduced pain, scarring, and recovery time.</p><ul><li>Endoscopic procedures allow visualization of internal organs and tissues for accurate diagnosis.</li><li>They offer a minimally invasive alternative to traditional surgery, reducing the risk of complications.</li><li>Endoscopic procedures can be used to treat conditions such as gastrointestinal disorders, urinary tract issues, and respiratory problems.</li><li>They involve the use of specialized instruments inserted through natural openings or small incisions.</li><li>Endoscopic procedures typically require only local anesthesia or sedation, resulting in faster recovery times.</li><li>They offer high success rates and improved patient outcomes compared to traditional surgical methods.</li></ul>",
+      "href": "/endoscopic-procedures/",
+      "reverse": true
+    },
+    {
+      "label": "Day care GI procedures",
+      "icon": "flaticon-examination",
+      "image": "/images/services/Untitled-design-69.jpg",
+      "title": "Day Care GI Procedures: Providing Comfort and Care for Young Patients",
+      "html": "<p>Day care GI procedures are minimally invasive procedures performed on children and infants, allowing them to return home the same day. These procedures offer a safe and convenient way to diagnose and treat a wide range of gastrointestinal conditions.</p><ul><li>Day care GI procedures allow children to receive necessary medical care without leaving their familiar environment.</li><li>These procedures are performed by experienced pediatric gastroenterologists using specialized equipment designed for children.</li><li>Safety measures include sedation to minimize discomfort and monitoring to ensure the child’s well-being.</li><li>Common procedures include endoscopy (visual examination of the digestive tract) and colonoscopy (examination of the colon).</li><li>Parents are fully informed and involved in the decision-making process to ensure their child’s comfort and care.</li><li>Day care GI procedures provide peace of mind for parents and ensure timely diagnosis and treatment for children.</li></ul>",
+      "href": "/day-care-gi-procedures/",
+      "reverse": false
+    },
+    {
+      "label": "Nutritional counselling",
+      "icon": "flaticon-medical-prescription",
+      "image": "/images/services/Untitled-design-70.jpg",
+      "title": "Comprehensive Nutritional Counseling for Gastrointestinal and Liver Health",
+      "html": "<p>Empower yourself with personalized nutritional guidance to optimize your digestive and liver health. Our expert counselors provide evidence-based recommendations tailored to your specific needs, addressing gastrointestinal disorders, liver function, and overall well-being.</p><ul><li>Optimize nutrient absorption and minimize digestive discomfort.</li><li>Reduce inflammation and support liver detoxification pathways.</li><li>Manage symptoms of gastrointestinal conditions such as IBS, Crohn’s disease, and ulcerative colitis.</li><li>Support liver function after viral or alcohol-related damage.</li><li>Provide dietary guidance for fatty liver disease, cirrhosis, and other liver disorders.</li><li>Promote a healthy gut microbiome and improve overall digestive health.</li></ul>",
+      "href": "/nutritional-counselling/",
+      "reverse": true
+    }
+  ]
+}

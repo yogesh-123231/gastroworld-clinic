@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Upper GI endoscopy – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/Untitled-design-66.jpg",
+      "listTitle": "effect on body part",
+      "list": [
+        "Impaired Digestive Function",
+        "Potential for Malabsorption Issues",
+        "Risk of Complications",
+        "Disruption of Insulin Production"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Understanding Upper GI Endoscopy: A Comprehensive Guide to Gastro Treatment",
+          "title": "What is Upper GI Endoscopy ?",
+          "text": [
+            "Upper gastrointestinal (GI) endoscopy is a minimally invasive procedure that allows physicians to visualize the upper GI tract, including the esophagus, stomach, and duodenum. It involves inserting a thin, flexible tube equipped with a camera and light source through the mouth and down into the GI tract. This procedure allows for the direct examination of the upper GI lining, enabling the detection and diagnosis of various gastrointestinal disorders."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "Upper GI endoscopy is commonly used to investigate symptoms such as abdominal pain, heartburn, difficulty swallowing, and unexplained weight loss. It can also be used to diagnose conditions such as gastroesophageal reflux disease (GERD), ulcers, gastritis, and certain types of cancer. Additionally, upper GI endoscopy can be therapeutic, allowing for the removal of polyps, dilation of narrowed areas, and the placement of feeding tubes. By providing a clear view of the upper GI tract, upper GI endoscopy plays a crucial role in the diagnosis and management of a wide range of gastrointestinal conditions."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Upper GI Endoscopy",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-ct-scan",
+          "title": "Diagnostic Upper GI Endoscopy",
+          "text": "Used to investigate symptoms such as abdominal pain, difficulty swallowing, or gastrointestinal bleeding, this procedure helps diagnose conditions such as gastroesophageal reflux disease (GERD), peptic ulcers, gastritis, and esophageal disorders.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-first-aid-box",
+          "title": "Therapeutic Upper GI Endoscopy",
+          "text": "Involves interventions to treat abnormalities detected during the examination, including dilation of strictures, removal of polyps or foreign bodies, control of bleeding, and placement of stents to relieve obstructions.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Surveillance Upper GI Endoscopy",
+          "text": "Conducted periodically in patients with conditions like Barrett’s esophagus or a history of peptic ulcers to monitor for disease progression, assess treatment response, and detect any signs of precancerous or cancerous changes in the upper gastrointestinal tract.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Screening Upper GI Endoscopy",
+          "text": "Recommended for individuals at increased risk of developing upper GI cancers, such as those with a family history of esophageal or gastric cancer or long-standing GERD symptoms, to detect abnormalities at an early stage and initiate timely treatment.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical",
+          "title": "Upper GI Endoscopy & Biopsy",
+          "text": "Involves the collection of tissue samples (biopsies) from abnormal areas for further examination under a microscope. Biopsies are essential for confirming diagnoses, assessing the severity of conditions, and detecting precancerous or cancerous changes in the upper GI tract.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-x-ray",
+          "title": "Palliative upper GI endoscopic procedures",
+          "text": "Palliative upper gastrointestinal (GI) endoscopic procedures are minimally invasive interventions designed to alleviate symptoms and improve quality of life for individuals with advanced upper GI malignancies or other palliative conditions.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Diagnostic Assessments",
+          "text": "We provides thorough diagnostic assessments using upper GI endoscopy to identify the underlying cause of symptoms like abdominal pain and swallowing difficulties.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Therapeutic Interventions",
+          "text": "We offers therapeutic interventions during upper GI endoscopy to address detected abnormalities. These interventions may include dilation of strictures, removal of polyps or foreign.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Surveillance Programs",
+          "text": "Gastroworld Clinic provides surveillance programs utilizing upper GI endoscopy for conditions like Barrett's esophagus or a history of peptic ulcers. Regular surveillance endoscopies.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Screening Services",
+          "text": "Gastroworld Clinic expert team provide GI endoscopy for individuals at increased risk of developing upper GI cancers. Screening endoscopies facilitate the early detection of abnormalities.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Upper Endoscopy & Biopsy",
+          "text": "Gastroworld Clinic team performs biopsy procedures during upper GI endoscopy to collect tissue samples for further examination. Biopsies are crucial for confirming diagnoses, assessing disease .",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Palliative upper GI endoscopic Procedure",
+          "text": "It offer targeted relief for individuals facing advanced gastrointestinal conditions, providing vital support and compassion in their journey towards wellness.\"",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Comman Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is an upper GI endoscopy?",
+          "a": "<p> An upper GI endoscopy is a minimally invasive procedure that allows a doctor to visually examine the upper gastrointestinal tract, including the esophagus, stomach, and duodenum, using a flexible tube with a camera and light source attached (endoscope). </p>"
+        },
+        {
+          "q": "Why is an upper GI endoscopy performed?",
+          "a": "<p> An upper GI endoscopy is performed to diagnose and evaluate various conditions affecting the upper digestive system, such as gastroesophageal reflux disease (GERD), peptic ulcers, gastritis, esophagitis, swallowing difficulties, and gastrointestinal bleeding. It can also be used to detect abnormalities, collect tissue samples for biopsy, and perform therapeutic interventions. </p>"
+        },
+        {
+          "q": "How is an upper GI endoscopy performed?",
+          "a": "<p> During an upper GI endoscopy, the patient is usually given sedation to help them relax and minimize discomfort. The endoscope is then gently inserted through the mouth and advanced into the esophagus, stomach, and duodenum. The doctor carefully examines the lining of the upper GI tract and may perform procedures such as biopsy or therapeutic interventions if necessary. </p>"
+        },
+        {
+          "q": "Is upper GI endoscopy painful?",
+          "a": "<p> Most patients tolerate upper GI endoscopy well and experience minimal discomfort due to sedation. Some may feel temporary discomfort, such as a sensation of pressure or bloating, during the procedure, but this typically resolves quickly afterward. </p>"
+        },
+        {
+          "q": "Are there any risks associated with upper GI endoscopy?",
+          "a": "<p> While upper GI endoscopy is considered safe, there are some risks, albeit rare. These may include bleeding, perforation of the gastrointestinal tract, adverse reactions to sedation, and infection. Your doctor will discuss these risks with you before the procedure. </p>"
+        }
+      ]
+    }
+  ]
+}

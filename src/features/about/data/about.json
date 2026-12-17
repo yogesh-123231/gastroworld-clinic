@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "title": "About Us – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "introImage": "/images/about/WhatsApp-Image-2024-05-28-at-1.53.39-PM-e1717050383310.jpeg",
+  "intro": {
+    "eyebrow": "ABOUT US",
+    "title": "Revitalize Your Digestive Health: Gastro Treatment Solutions\"",
+    "text": [
+      "Dr. Manoj Kolhe is a highly skilled and experienced gastroenterologist specializing in the diagnosis and treatment of diseases of the digestive system. With a keen eye for detail and a comprehensive understanding of the latest advancements in gastroenterology, Dr. Manoj Kolhe provides exceptional care to patients facing a wide range of digestive issues."
+    ]
+  },
+  "introMore": {
+    "eyebrow": "",
+    "title": "",
+    "text": [
+      "Dr. Manoj Kolhe is a renowned Indian physician, specializing in internal medicine. With over two decades of experience, he has earned a reputation for his exceptional diagnostic skills and compassionate patient care. He is known for his holistic approach to medicine, combining traditional treatments with modern medical practices. Dr. Kolhe is a respected member of the medical community, often invited to speak at conferences and seminars. His dedication to his patients and the field of medicine has made him a beloved figure in the medical world."
+    ]
+  },
+  "highlights": [
+    {
+      "icon": "ion ion-android-done",
+      "title": "Specialized Care",
+      "text": "",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Experienced Staff",
+      "text": "",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Advanced Facilities",
+      "text": "",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Comprehensive Services",
+      "text": "",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Patient-Centric Approach",
+      "text": "",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Proven Results",
+      "text": "",
+      "href": null
+    }
+  ],
+  "specialist": {
+    "eyebrow": "Our Specialist",
+    "title": "DR Manoj Kolhe",
+    "text": [
+      "Dr Manoj Kolhe is the Best Gastroenterologist,Hepatologist (LIVER SPECIALIST) and Therapeutic Endoscopist in Nigdi,Ravet,Chikhali,Pimpri Chinchwad and Pune.. His expertise is ERCP, CBD and PD stenting , Enteral stenting for esophageal, duodenal, colonic narrowing/malignancy. He has profound experience with esophageal, anorectal manometry and biofeedback therapy."
+    ],
+    "image": "/images/doctor/WhatsApp-Image-2024-05-27-at-3.56.38-PM-scaled-e1716807167683.jpeg",
+    "button": "Read More"
+  },
+  "story": {
+    "eyebrow": "Our Story",
+    "title": "Explore Our Story",
+    "text": [
+      "Dr. Kolhe emphasizes the importance of early diagnosis and treatment for GI disorders. By promptly identifying the underlying cause, patients can receive appropriate treatment and prevent further complications. He offers a wide range of diagnostic tests, including endoscopy, colonoscopy, and capsule endoscopy, to accurately diagnose GI conditions."
+    ]
+  },
+  "values": [
+    {
+      "icon": "ion ion-android-done",
+      "title": "Our Mission",
+      "text": "To deliver comprehensive and personalized gastroenterology and hepatology services to individuals of all ages.",
+      "href": null
+    },
+    {
+      "icon": "ion ion-android-done",
+      "title": "Our Vision",
+      "text": "Our vision is to lead the way in gastrointestinal care, setting the standard for excellence in Gastroenterology, Hepatology, and Therapeutic Endoscopy.",
+      "href": null
+    }
+  ],
+  "storyImage": "/images/about/LiverDisease_share-1638x2048.jpg",
+  "testimonialHeading": {
+    "eyebrow": "Patient Stories",
+    "title": "\"Words from Satisfied Clients\"",
+    "text": []
+  }
+}

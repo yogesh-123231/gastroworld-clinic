@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Liver transplant counselling – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/ac957173016a3c9037e9add10e402878.jpg",
+      "listTitle": "effect on body part",
+      "list": [
+        "Liver",
+        "Kidneys",
+        "Gastrointestinal Tract",
+        "Central Nervous System"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Liver Transplant Counselling: A Comprehensive Guide",
+          "title": "What is Liver Transplant Counselling ?",
+          "text": [
+            "Liver transplant counselling is a crucial process that provides patients and their families with essential information and support before, during, and after a liver transplant. This counselling involves discussions about the transplant procedure, risks and benefits, and the lifestyle changes required to ensure successful outcomes. It also addresses the emotional and psychological aspects of the transplant, including coping with the diagnosis, the waiting period, and the transition to life after surgery."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "Liver transplant counselling is typically conducted by a multidisciplinary team of healthcare professionals, including surgeons, hepatologists, nurses, and social workers. The team works together to provide patients with a comprehensive understanding of the transplant process and to address their individual needs and concerns. Counselling sessions cover various topics, such as the different types of liver transplants, the eligibility criteria, the evaluation process, and the surgical techniques involved. Additionally, counsellors discuss the potential risks and complications of the transplant, including the risk of rejection, infection, and bleeding. They also emphasize the importance of adherence to medication regimens and lifestyle modifications, such as a healthy diet and regular exercise, to promote long-term graft survival and overall well-being."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Liver Transplant Counselling",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-examination",
+          "title": "Pre-Transplant Counselling",
+          "text": "Informs patients about the transplant process, risks, and benefits. Assesses medical and psychological eligibility for transplantation. Provides education on lifestyle changes and medication adherence.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-consulting",
+          "title": "Intra-Transplant Counselling",
+          "text": "Supports patients during the transplant surgery and hospital stay. Addresses fears, anxiety, and pain management. Provides emotional and practical assistance for family members.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Post-Transplant Counselling",
+          "text": "Monitors patients’ recovery and adherence to treatment plans. Addresses challenges related to immunosuppression, organ rejection, and lifestyle adjustments. Provides ongoing emotional support and coping mechanisms.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription",
+          "title": "Grief and Loss Counselling",
+          "text": "Assists patients and families who have experienced the loss of a donor or transplant recipient. Facilitates the grieving process and provides coping strategies. Offers support and resources for emotional well-being.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-report",
+          "title": "Ethical Counselling",
+          "text": "Discusses ethical dilemmas associated with organ donation and transplantation. Involves patients, families, and healthcare professionals in decision-making. Addresses issues of consent, allocation, and equitable access.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-care",
+          "title": "Lifestyle Modification Counselling",
+          "text": "Promotes healthy lifestyle choices to support liver function and overall well-being. Includes guidance on diet, exercise, stress management, and smoking cessation. Connects patients with support groups and resources.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Pre-Operative Evaluation",
+          "text": "Comprehensive medical history and physical examination Liver function tests, imaging studies, and other diagnostic tests Assessment of overall health and suitability for transplant.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Patient Education and Support",
+          "text": "Gastroworld Clinic providing detailed information about the transplant process, risks, and expectations. Facilitating support groups and connecting patients with resources.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Psychosocial Counseling",
+          "text": "Gastroworld Clinic addressing the emotional, social, and psychological aspects of undergoing a liver transplant. Helping patients cope with anxiety, depression, and other challenges.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Nutritional Counseling",
+          "text": "Gastroworld Clinic optimizing the patient's nutritional status before and after transplant to ensure optimal recovery and maintain liver health.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Medication Management",
+          "text": "Gastroworld Clinic Doctors Team monitoring and adjusting medications to prevent rejection, manage complications, and support liver function.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Post-transplant Follow-up and Care",
+          "text": "Providing ongoing medical care, monitoring, and support after the transplant to ensure long-term success and prevent complications.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Commaon Quries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is liver transplant counselling, and why is it important?",
+          "a": "<p> Liver transplant counselling is a comprehensive process that involves providing education, support, and guidance to patients and their families throughout the liver transplant journey. It aims to address emotional, psychological, and practical aspects of transplantation, helping patients make informed decisions, cope with challenges, and achieve the best possible outcomes. </p>"
+        },
+        {
+          "q": "Who provides liver transplant counselling?",
+          "a": "<p> Liver transplant counselling is typically provided by a multidisciplinary team of healthcare professionals, including transplant coordinators, social workers, psychologists, dietitians, and other specialists. These professionals work together to address the diverse needs of patients and their families before, during, and after transplantation. </p>"
+        },
+        {
+          "q": "What topics are covered during liver transplant counselling sessions?",
+          "a": "<p> Liver transplant counselling covers a wide range of topics, including the transplant evaluation process, waitlist management, surgical considerations, post-transplant care, medication management, psychological support, nutritional guidance, and coping strategies for patients and their families. </p>"
+        },
+        {
+          "q": "How can I prepare for liver transplant counselling?",
+          "a": "<p> To prepare for liver transplant counselling, patients and their families should gather relevant medical records, prepare a list of questions or concerns, familiarize themselves with the transplant process, and be open and honest about their emotions, preferences, and goals. It’s also helpful to bring a support person to appointments for added comfort and assistance. </p>"
+        },
+        {
+          "q": "What can I expect during liver transplant counselling sessions?",
+          "a": "<p> During liver transplant counselling sessions, patients can expect to receive personalized education, support, and guidance tailored to their specific needs and circumstances. Counsellors will address any questions or concerns, provide information about the transplant process, and help patients and their families navigate the emotional and practical challenges associated with transplantation. </p>"
+        }
+      ]
+    }
+  ]
+}

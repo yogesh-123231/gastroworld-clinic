@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-white font-body text-[15px] leading-[2] text-muted; }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading font-semibold leading-snug text-ink; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-wrap px-[15px]; }
+  .wrap-wide { @apply mx-auto w-full max-w-wide px-[15px]; }
+  .btn { @apply inline-flex items-center justify-center gap-3 rounded-[3px] bg-brand px-[30px] py-[15px] font-heading text-[14px] font-semibold uppercase leading-none text-white transition hover:bg-head disabled:opacity-60; }
+  .field { @apply w-full rounded-[3px] border border-transparent bg-[#F4F5F9] px-4 py-3 text-[15px] text-head outline-none focus:border-brand; }
+  .rich p { @apply mb-4; }
+  .rich ul { @apply mb-4 list-disc pl-5; }
+  .rich ol { @apply mb-4 list-decimal pl-5; }
+  .rich li { @apply mb-1; }
+  .rich strong { @apply font-semibold text-head; }
+  .rich h2, .rich h3, .rich h4, .rich h5 { @apply mb-3 mt-5 text-[20px]; }
+  .rich a { @apply text-link; }
+}

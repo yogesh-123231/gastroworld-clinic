@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fibroscan – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/fibro.webp",
+      "listTitle": "effect on body part",
+      "list": [
+        "Detects liver fibrosis and steatosis non-invasively",
+        "Assesses liver stiffness and fat content",
+        "Monitors disease progression and response to treatment",
+        "Guides treatment decisions"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Fibroscan: A Non-Invasive Tool for Assessing Liver Fibrosis in Gastrointestinal Diseases",
+          "title": "What is Fibroscan?",
+          "text": [
+            "FibroScan, also known as transient elastography, is a non-invasive diagnostic tool used to assess liver health and detect liver diseases such as fibrosis and cirrhosis. It is a painless procedure that uses ultrasound technology to measure the stiffness of the liver, which is an indicator of the degree of liver damage. FibroScan is a significant advancement in the field of gastroenterology, as it provides a more accurate and less invasive alternative to liver biopsy, which is the traditional method of diagnosing liver diseases."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "The FibroScan device consists of a probe that is placed on the skin over the liver, typically on the right side of the abdomen. The probe emits a low-frequency pulse of ultrasound waves, which penetrate the liver tissue and cause it to vibrate. The speed at which the vibrations travel through the liver is measured, and this information is used to calculate the liver's stiffness. The stiffer the liver, the more likely it is to be damaged by fibrosis or cirrhosis."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Fibroscan",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-medical",
+          "title": "Pre-treatment Fibroscan",
+          "text": "Assessing liver fibrosis before initiating gastro treatment to determine baseline liver health.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Monitoring Fibroscan",
+          "text": "Regular Fibroscan evaluations during gastro treatment to track liver stiffness changes and treatment effectiveness.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Post-treatment Fibroscan",
+          "text": "Evaluating liver fibrosis levels after completion of gastro treatment to assess treatment outcomes.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-consulting",
+          "title": "Fibroscan-guided treatment",
+          "text": "Adjusting gastro treatment strategies based on Fibroscan results to optimize liver health.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription-1",
+          "title": "Fibroscan for complication prediction",
+          "text": "Using Fibroscan to predict and prevent gastro treatment-related liver complications such as portal hypertension.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-prescription",
+          "title": "Fibroscan for long-term management",
+          "text": "Incorporating Fibroscan into long-term gastro treatment plans for continuous monitoring and liver health maintenance.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Fibroscan-guided lifestyle interventions",
+          "text": "Fibroscan results to optimize diet, exercise, and lifestyle habits for liver health improvement.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Medication Management",
+          "text": "Gastroworld Clinic prescribing and monitoring medications to treat liver-related conditions identified through Fibroscan assessments.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Hepatitis Management",
+          "text": "Comprehensive care for hepatitis B and C patients, including antiviral therapies and Fibroscan monitoring to assess treatment response.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Fatty liver disease Management",
+          "text": "Multidisciplinary approach combining dietary modifications, weight management, and medication therapies guided by Fibroscan evaluations.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Cirrhosis management",
+          "text": "Gastroworld Clinic provide personalized treatment plans for cirrhosis patients, incorporating Fibroscan monitoring to assess disease progression and guide interventions.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Fibroscan-guided liver health screenings",
+          "text": "Regular screening to detect liver fibrosis early and initiate timely interventions for prevention and management.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Common Querise",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is Fibroscan?",
+          "a": "<p> Fibroscan is a non-invasive medical device that uses ultrasound technology to measure liver stiffness. It is used to assess liver fibrosis, a condition characterized by the thickening and scarring of liver tissue. </p>"
+        },
+        {
+          "q": "How does Fibroscan work?",
+          "a": "<p> Fibroscan generates low-frequency ultrasound waves that pass through the liver. The stiffness of the liver tissue affects the speed at which the waves travel, and Fibroscan measures this speed to determine liver stiffness. </p>"
+        },
+        {
+          "q": "What are the indications for Fibroscan?",
+          "a": "<p> Assessing liver fibrosis in patients with chronic liver diseases such as hepatitis B, hepatitis C, and non-alcoholic fatty liver disease (NAFLD)Monitoring the progression of liver fibrosis over time*Guiding treatment decisions and assessing response to therapy </p>"
+        },
+        {
+          "q": "How is Fibroscan performed?",
+          "a": "<p> Fibroscan is a quick and painless procedure. The patient lies down on an examination table with their right arm raised. The technician places the Fibroscan probe on the patient’s abdomen and applies gentle pressure. The probe generates ultrasound waves and measures the liver’s stiffness. </p>"
+        },
+        {
+          "q": "What are the limitations of Fibroscan?",
+          "a": "<p>  Severe obesityAscites (fluid accumulation in the abdomen)Severe liver inflammation or necrosis </p>"
+        }
+      ]
+    }
+  ]
+}

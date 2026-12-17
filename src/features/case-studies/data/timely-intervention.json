@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Timely Intervention – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "images": [
+    "/images/case-studies/case-1.jpg",
+    "/images/case-studies/case-2.jpg"
+  ],
+  "infoTitle": "Project Info",
+  "infoText": "It is a long-established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
+  "info": [
+    {
+      "label": "Date",
+      "value": "14 August 2023"
+    },
+    {
+      "label": "Client",
+      "value": "Nik Morison"
+    },
+    {
+      "label": "Category",
+      "value": "Angioplasty"
+    },
+    {
+      "label": "Project",
+      "value": "Medicate"
+    },
+    {
+      "label": "Type of Service",
+      "value": "Orthodontics"
+    }
+  ],
+  "title": "Successful Management of Acute Pancreatitis with Choledocholithiasis",
+  "body": [
+    "A 55-year-old male presented to the emergency room with sudden and severe abdominal pain, subsequently diagnosed as acute pancreatitis. The patient was managed conservatively in the critical care unit. On the first day, he developed fever, and liver function tests (LFTs) indicated a cholestatic pattern. Aggressive treatment commenced, including higher antibiotics and ursodeoxycholic acid (UDCA). However, minimal improvement was observed in LFTs on the second day. Further investigations revealed choledocholithiasis with gallbladder calculi on magnetic resonance cholangiopancreatography (MRCP). Inflammatory markers such as C-reactive protein (CRP) and procalcitonin were significantly elevated. Urgent endoscopic retrograde cholangiopancreatography (ERCP) with stone removal and biliary stent deployment was performed, leading to a smooth recovery.",
+    "The patient was discharged on the seventh day with normalized LFTs and infection markers. In a subsequent interval laparoscopic cholecystectomy performed the following month, the procedure proceeded without complications. The biliary stent was removed, and clearance of the common bile duct (CBD) was confirmed on repeat ERCP. This case highlights the effectiveness of urgent ERCP and stenting in preventing major complications associated with choledocholithiasis. Additionally, the timely intervention reduced hospital stay and mitigated the risk of sepsis, underscoring the importance of prompt diagnosis and management in acute pancreatitis with concurrent biliary tract obstruction."
+  ],
+  "recent": {
+    "eyebrow": "EXPLORE RECENT PROJECTS",
+    "title": "Watch Latest Our Work",
+    "text": []
+  }
+}

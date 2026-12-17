@@ -1,0 +1,17 @@
+import Button from '@/shared/components/ui/Button';
+import SectionHeading from '@/shared/components/ui/SectionHeading';
+import DoctorCard from '@/features/doctor/components/DoctorCard';
+
+export default function Specialist({ specialist }) {
+  return (
+    <section className="pb-8 pt-[90px]">
+      <div className="mx-auto grid w-full max-w-[1126px] items-center gap-12 px-[15px] lg:grid-cols-2 lg:gap-16">
+        <div>
+          <SectionHeading {...specialist} tone="blue" />
+          <Button href="/dr-manoj-kolhe/" className="mt-8">Read More</Button>
+        </div>
+        <DoctorCard />
+      </div>
+    </section>
+  );
+}

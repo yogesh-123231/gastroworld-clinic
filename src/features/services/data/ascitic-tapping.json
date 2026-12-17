@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Ascitic Tapping – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/Ascitic-Tapping.webp",
+      "listTitle": "effect on body part",
+      "list": [
+        "Reduces abdominal discomfort and bloating",
+        "Improves breathing and circulation",
+        "Lowered risk of infection",
+        "Improved respiratory function"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Ascitic Tapping: A Comprehensive Guide to Gastro Treatment",
+          "title": "What is Ascitic Tapping ?",
+          "text": [
+            "Ascitic tapping, also known as paracentesis, is a medical procedure that involves the removal of excess fluid from the abdominal cavity. This procedure is commonly used in the treatment of gastrointestinal disorders, particularly those that lead to the accumulation of fluid in the abdomen, a condition known as ascites. Ascitic tapping is a minimally invasive procedure that can provide significant relief to patients suffering from gastrointestinal issues, such as liver cirrhosis, cancer, or heart failure."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "The process of ascitic tapping involves the insertion of a needle or catheter into the abdominal cavity, allowing the excess fluid to be drained. This procedure is typically performed under local anesthesia and can be completed in a relatively short amount of time. Following the procedure, patients may experience some discomfort or pain, but this can usually be managed with over-the-counter pain medications. Ascitic tapping can provide immediate relief from symptoms such as abdominal swelling, pain, and difficulty breathing, and can also help to improve overall gastrointestinal function. In some cases, ascitic tapping may be combined with other treatments, such as dietary changes or medications, to provide the most effective and comprehensive care for patients with gastrointestinal disorders."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Ascitic Tapping",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-medical-report",
+          "title": "Diagnostic Paracentesis",
+          "text": "Performed to obtain a sample of ascitic fluid for diagnostic purposes, such as evaluating liver function, ruling out infection, or assessing for malignancy.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Large-Volume Paracentesis (LVP)",
+          "text": "A more aggressive form of therapeutic paracentesis that removes up to 5 liters of ascitic fluid at a time. It is typically performed in patients with tense ascites or refractory ascites.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Transjugular Intrahepatic Portosystemic Shunt (TIPS)",
+          "text": "A minimally invasive procedure that creates a shunt between the portal vein and the hepatic vein, reducing pressure in the portal system and improving ascites formation.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Assessment of Liver Function",
+          "text": "Ascitic tapping can help assess the severity of liver dysfunction by analyzing ascitic fluid composition, aiding in determining candidacy for liver transplant.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Symptom Management",
+          "text": "We Can Improve By reducing abdominal pressure and discomfort through ascitic fluid drainage, tapping can improve the patient's quality of life while awaiting transplantation.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Monitoring Disease Progression",
+          "text": "Serial ascitic tapping allows for regular monitoring of ascites development and response to treatment, informing decisions regarding the timing of liver transplant.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Evaluating Complications",
+          "text": "Analysis of ascitic fluid can identify complications such as spontaneous bacterial peritonitis, guiding management strategies and optimizing patient condition",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Pre-transplant Optimization",
+          "text": "Pre-Transplant optimization is therapeutic tapping can optimize fluid balance and electrolyte levels, addressing any imbalances that could impact on the success.",
+          "href": null
+        },
+        {
+          "icon": "",
+          "title": "Patient Education",
+          "text": "When necessary, our Gastroworld Clinic experienced surgeons team perform advanced surgical procedures to address gastrointestinal conditions and improve quality of life for our patients.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Common Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What is ascitic tapping?",
+          "a": "<p> Ascitic tapping is a procedure where a needle is inserted into the abdomen to remove excess fluid (ascites) that has accumulated due to conditions like liver cirrhosis or heart failure. </p>"
+        },
+        {
+          "q": "When is ascitic tapping necessary?",
+          "a": "<p> Ascitic tapping is recommended when the fluid accumulation causes discomfort, difficulty breathing, or affects organ function. </p>"
+        },
+        {
+          "q": "How is ascitic tapping performed?",
+          "a": "<p> The procedure is usually performed in a hospital or outpatient setting. The patient lies on their back, and the abdomen is cleaned and numbed. A needle is inserted into the abdomen, and the fluid is drained into a container. </p>"
+        },
+        {
+          "q": "What are the risks of ascitic tapping?",
+          "a": "<p> Ascitic tapping is generally considered a safe procedure, but potential risks include infection, bleeding, and damage to nearby organs. </p>"
+        },
+        {
+          "q": "Is ascitic tapping a permanent solution?",
+          "a": "<p> No, ascitic tapping is not a permanent solution. The underlying condition causing the fluid accumulation must be treated to prevent fluid from re-accumulating. </p>"
+        }
+      ]
+    }
+  ]
+}

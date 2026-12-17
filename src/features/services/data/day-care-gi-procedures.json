@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Day care GI procedures – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "image": "/images/services/1.jpg",
+  "intro": {
+    "eyebrow": "What is Day care GI Procedures?",
+    "title": "Day Care GI Procedures at Gastroworld Clinic",
+    "text": [
+      "At Gastroworld Clinic, we specialize in providing advanced day care gastrointestinal procedures, offering patients convenient and efficient solutions for diagnosing and managing a variety of gastrointestinal conditions. Our comprehensive range of day care procedures includes endoscopic examinations such as upper endoscopy and colonoscopy, as well as therapeutic interventions like polyp removal, stricture dilation, and hemorrhoid treatment. With a dedicated team of experienced gastroenterologists and state-of-the-art facilities, we prioritize patient comfort, safety, and rapid recovery."
+    ]
+  },
+  "heading": {
+    "eyebrow": "What We Provide",
+    "title": "Our Services",
+    "text": []
+  },
+  "tabs": [
+    {
+      "label": "Ascitic tapping",
+      "icon": "flaticon-ct-scan",
+      "image": "/images/services/Untitled-design-74.jpg",
+      "title": "Ascitic Tapping: A Procedure for Fluid Removal",
+      "html": "<p>Ascitic tapping, also known as paracentesis, is a medical procedure used to remove excess fluid from the abdomen. This fluid, known as ascites, can accumulate due to various underlying medical conditions, such as liver disease or heart failure.</p><ul><li>Ascitic tapping involves inserting a needle into the abdomen to drain the excess fluid.</li><li>The procedure is performed under local anesthesia and usually takes less than 30 minutes.</li><li>Ascitic tapping can provide immediate relief from symptoms such as abdominal pain, bloating, and shortness of breath.</li><li>It can also help improve liver function and reduce the risk of complications.</li><li>In some cases, ascitic tapping may need to be repeated multiple times to remove the excess fluid effectively.</li><li>The procedure is generally safe, but there may be some risks, such as infection or bleeding.</li></ul>",
+      "href": "/ascitic-tapping/",
+      "reverse": false
+    },
+    {
+      "label": "Albumin infusion",
+      "icon": "flaticon-medical",
+      "image": "/images/services/THUMBNAIL_shutterstock_573681286.jpg",
+      "title": "Albumin Infusion",
+      "html": "<p>Albumin infusion is a safe and effective way to improve fluid status and prevent hypoalbuminemia during day care gastrointestinal (GI) procedures.</p><ul><li>Albumin is a protein that maintains fluid balance and prevents dehydration.</li><li>Hypoalbuminemia can occur during GI procedures due to fluid loss and protein depletion.</li><li>Albumin infusion can restore fluid volume and prevent complications associated with hypoalbuminemia.</li><li>Albumin infusion is typically administered intravenously before or during the procedure.</li><li>The dose of albumin is determined based on the patient’s fluid status and albumin levels.</li><li>Albumin infusion is generally well-tolerated, with minimal side effects.</li></ul>",
+      "href": "/albumin-infusion/",
+      "reverse": true
+    },
+    {
+      "label": "Vaccination",
+      "icon": "flaticon-injection",
+      "image": "/images/services/Untitled-design-79.jpg",
+      "title": "Vaccination Requirements for Day Care",
+      "html": "<p>Ensuring your child's well-being in day care requires up-to-date vaccinations. This article provides essential information on the recommended vaccinations and their importance for preventing childhood diseases.</p><ul><li>Vaccinations protect children from potentially life-threatening diseases like measles, mumps, and whooping cough.</li><li>Day care facilities often require proof of vaccination as a condition of enrollment to minimize the risk of outbreaks.</li><li>Vaccines are safe and effective, having undergone rigorous testing and approval processes.</li><li>The recommended vaccination schedule varies depending on the child’s age and health status, so consult with your healthcare provider.</li><li>Some vaccines require multiple doses over time, so it’s crucial to follow the recommended schedule.</li><li>By vaccinating your child, you contribute to herd immunity and protect vulnerable individuals who cannot be vaccinated.</li></ul>",
+      "href": "/vaccination/",
+      "reverse": false
+    },
+    {
+      "label": "Fibroscan (by appointment)",
+      "icon": "fas fa-magic",
+      "image": "/images/services/Untitled-design-77.jpg",
+      "title": "Fibroscan: A Non-Invasive Liver Health Assessment",
+      "html": "<p>Fibroscan provides a quick and painless way to assess liver health and identify potential liver fibrosis or cirrhosis. This advanced technology is now available by appointment at our daycare facility, offering convenient and timely access to liver health screening.</p><ul><li>Fibroscan is a non-invasive procedure that uses sound waves to measure liver stiffness.</li><li>It can detect liver fibrosis and cirrhosis, which are often associated with chronic liver disease.</li><li>The test is quick and painless, taking only a few minutes to complete.</li><li>It is safe for most people, including children, and does not require any preparation.</li><li>Results are available immediately, allowing for prompt follow-up care if necessary.</li><li>Appointments are available at our daycare facility for your convenience.</li></ul>",
+      "href": "/fibroscan/",
+      "reverse": true
+    },
+    {
+      "label": "Laboratory",
+      "icon": "fas fa-hospital",
+      "image": "/images/services/pexels-rethaferguson-3825443.jpg",
+      "title": "Laboratory Services for Day Care Centers",
+      "html": "<p>Our laboratory offers comprehensive testing and analysis services tailored to the unique needs of day care centers, ensuring the health and well-being of children in their care.</p><ul><li>Water Testing: Monitor water quality for safety and prevent waterborne illnesses.</li><li>Food Testing: Ensure food safety and prevent foodborne outbreaks.<br/>Environmental Testing: Assess indoor and outdoor air quality, soil, and surfaces for potential hazards.</li><li>Infection Control Testing: Detect and prevent the spread of infectious diseases through surface swabbing and air sampling.</li><li>Medical Testing: Provide routine screenings and diagnostic tests for children, including bloodwork and urinalysis.</li><li>Consulting Services: Offer expert guidance on infection prevention, environmental health, and regulatory compliance.</li></ul>",
+      "href": "/laboratory/",
+      "reverse": false
+    },
+    {
+      "label": "Pharmacy services",
+      "icon": "flaticon-medical-prescription-1",
+      "image": "/images/services/pexels-karolina-grabowska-4047009.jpg",
+      "title": "Enhancing Patient Care through Pharmacy Services in Day Care",
+      "html": "<p>Pharmacy services play a vital role in supporting the health and well-being of patients receiving day care. By collaborating with healthcare professionals and coordinating medication management, pharmacies can optimize drug therapy, improve medication adherence, and reduce medication-related risks.</p><ul><li>Pharmacies provide medication counseling and education to patients and their caregivers.</li><li>Pharmacies monitor medication therapy and identify potential drug interactions or adverse effects.</li><li>Pharmacies dispense medications in a timely and safe manner, ensuring accurate dosage and administration.</li><li>Pharmacies offer medication synchronization services to improve medication adherence.</li><li>Pharmacies collaborate with healthcare professionals to develop individualized care plans for patients.</li><li>Pharmacies provide ongoing support and monitoring to optimize patient outcomes.</li></ul>",
+      "href": "/pharmacy-services/",
+      "reverse": true
+    }
+  ]
+}

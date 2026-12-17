@@ -1,0 +1,57 @@
+@font-face{font-family:flaticon;src:url(/fonts/flaticon.ttf) format("truetype");font-display:block}
+@font-face{font-family:Ionicons;src:url(/fonts/ionicons.ttf) format("truetype");font-display:block}
+@font-face{font-family:"FA Solid";font-weight:900;src:url(/fonts/fa-solid.woff2) format("woff2");font-display:block}
+@font-face{font-family:"FA Brands";src:url(/fonts/fa-brands.woff2) format("woff2");font-display:block}
+[class*="flaticon-"]::before,[class*="ion-"]::before,.fas::before,.fab::before{font-style:normal;font-weight:400;line-height:1;-webkit-font-smoothing:antialiased}
+[class*="flaticon-"]::before{font-family:flaticon}
+[class*="ion-"]::before{font-family:Ionicons}
+.fas::before{font-family:"FA Solid";font-weight:900}
+.fab::before{font-family:"FA Brands"}
+.fa-angle-down::before{content:"\f107"}
+.fa-award::before{content:"\f559"}
+.fa-carrot::before{content:"\f787"}
+.fa-cloud::before{content:"\f0c2"}
+.fa-dna::before{content:"\f471"}
+.fa-facebook-f::before{content:"\f39e"}
+.fa-handshake::before{content:"\f2b5"}
+.fa-hospital::before{content:"\f0f8"}
+.fa-instagram::before{content:"\f16d"}
+.fa-magic::before{content:"\f0d0"}
+.fa-nutritionix::before{content:"\f3d6"}
+.fa-quote-right::before{content:"\f10e"}
+.fa-shopping-basket::before{content:"\f291"}
+.fa-star::before{content:"\f005"}
+.fa-sync-alt::before{content:"\f2f1"}
+.fa-wine-bottle::before{content:"\f72f"}
+.fa-youtube::before{content:"\f167"}
+.flaticon-care::before{content:"\f105"}
+.flaticon-consulting::before{content:"\f10e"}
+.flaticon-coronavirus::before{content:"\f122"}
+.flaticon-ct-scan::before{content:"\f118"}
+.flaticon-doctor-1::before{content:"\f10a"}
+.flaticon-examination::before{content:"\f106"}
+.flaticon-first-aid-box::before{content:"\f115"}
+.flaticon-health-insurance::before{content:"\f11a"}
+.flaticon-healthcare::before{content:"\f11b"}
+.flaticon-injection::before{content:"\f110"}
+.flaticon-medical::before{content:"\f111"}
+.flaticon-medical-prescription::before{content:"\f10d"}
+.flaticon-medical-prescription-1::before{content:"\f117"}
+.flaticon-medical-report::before{content:"\f102"}
+.flaticon-medical-report-1::before{content:"\f10b"}
+.flaticon-medicine::before{content:"\f108"}
+.flaticon-stethoscope::before{content:"\f101"}
+.flaticon-syringe::before{content:"\f107"}
+.flaticon-virus::before{content:"\f121"}
+.flaticon-x-ray::before{content:"\f113"}
+.ion-android-color-palette::before{content:"\f37b"}
+.ion-android-done::before{content:"\f383"}
+.ion-android-star-half::before{content:"\f3ad"}
+.ion-email-unread::before{content:"\f3c3"}
+.ion-ios-email::before{content:"\f423"}
+.ion-ios-gear-outline::before{content:"\f43c"}
+.ion-ios-telephone::before{content:"\f4b9"}
+.ion-ios-wineglass::before{content:"\f4d1"}
+.ion-location::before{content:"\f1ff"}
+.ion-plus-round::before{content:"\f217"}
+.ion-waterdrop::before{content:"\f25b"}

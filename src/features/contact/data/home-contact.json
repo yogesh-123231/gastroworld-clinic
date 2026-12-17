@@ -1,0 +1,20 @@
+[
+  {
+    "icon": "ion ion-location",
+    "title": "Our Location",
+    "text": "Dr Manoj Kolhe,NP Lifestyle,1st Floor,Near Union Bank,Old Pune Mumbai Highway,Akurdi,Nigdi, Pimpri Chinchwad,Pune,Maharashtra 411035",
+    "href": null
+  },
+  {
+    "icon": "ion ion-ios-telephone",
+    "title": "Our Contact",
+    "text": "+91-7038500664",
+    "href": "tel:+917038500664"
+  },
+  {
+    "icon": "ion ion-email-unread",
+    "title": "Mail Us",
+    "text": "docmanojck@gmail.com",
+    "href": "mailto:docmanojck@gmail.com"
+  }
+]

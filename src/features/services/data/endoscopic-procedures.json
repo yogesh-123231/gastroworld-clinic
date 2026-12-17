@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Endoscopic Procedures – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "image": "/images/services/endoscopy.png",
+  "intro": {
+    "eyebrow": "What is Endoscopic Procedures?",
+    "title": "Endoscopic Procedures at Gastroworld Clinic",
+    "text": [
+      "At Gastroworld Clinic, we offer state-of-the-art endoscopic procedures aimed at diagnosing and treating a wide array of gastrointestinal disorders with precision and care. Our experienced team of gastroenterologists utilizes advanced endoscopic technology to perform minimally invasive procedures such as upper endoscopy, colonoscopy, and advanced therapeutic interventions. These procedures enable us to accurately diagnose conditions ranging from acid reflux and irritable bowel syndrome to more complex issues such as inflammatory bowel disease and gastrointestinal cancers."
+    ]
+  },
+  "heading": {
+    "eyebrow": "What We Provide",
+    "title": "Our Services",
+    "text": []
+  },
+  "tabs": [
+    {
+      "label": "Upper GI endoscopy/ Gastroscopy/ OGD Scopy",
+      "icon": "flaticon-ct-scan",
+      "image": "/images/services/Untitled-design-67.jpg",
+      "title": "Upper Gastrointestinal Endoscopy: A Comprehensive Guide",
+      "html": "<p>Upper gastrointestinal endoscopy, also known as gastroscopy or OGD scopy, is a minimally invasive procedure that allows doctors to examine the lining of the esophagus, stomach, and duodenum. It is used to diagnose and treat a wide range of conditions, including ulcers, gastritis, and certain types of cancer.</p><ul><li>Upper GI endoscopy allows for direct visualization of the esophagus, stomach, and duodenum.</li><li>Gastroscopy is specifically used to examine the stomach and is commonly performed to diagnose and treat ulcers, gastritis, and tumors.</li><li>OGD (esophagogastroduodenoscopy) scopy combines gastroscopy with examination of the esophagus and duodenum.</li><li>Endoscopic procedures involve inserting a thin, flexible tube with a camera into the upper digestive tract.</li><li>Common indications for upper GI endoscopy include abdominal pain, heartburn, nausea, and difficulty swallowing.</li><li>Potential complications of upper GI endoscopy include bleeding, perforation, and infection, although these are rare.</li></ul>",
+      "href": "/upper-gi-endoscopy/",
+      "reverse": false
+    },
+    {
+      "label": "Colonoscopy/ Sigmoidoscopy",
+      "icon": "flaticon-health-insurance",
+      "image": "/images/services/Untitled-design-73.jpg",
+      "title": "Colonoscopy and Sigmoidoscopy: Essential Tools for Colorectal Health",
+      "html": "<p>Colonoscopy and sigmoidoscopy are vital procedures for detecting and preventing colorectal cancer. These minimally invasive exams offer a clear view of the large intestine, allowing doctors to identify and remove polyps or other abnormalities.</p><ul><li>Colonoscopy examines the entire colon and rectum, while sigmoidoscopy focuses on the lower colon and rectum.</li><li>Both procedures use a thin, flexible tube with a camera at the end.</li><li>Colonoscopy requires sedation, while sigmoidoscopy typically does not.</li><li>Preparation for both exams involves a clear liquid diet and bowel cleansing.</li><li>Early detection of polyps or cancer through these procedures can significantly improve outcomes.</li><li>Regular screenings are recommended for individuals over the age of 45, or sooner if there is a family history of colorectal cancer.</li></ul>",
+      "href": "/colonoscopy-sigmoidoscopy/",
+      "reverse": true
+    },
+    {
+      "label": "ERCP - stone removal and stenting(needs hospitalization)",
+      "icon": "flaticon-x-ray",
+      "image": "/images/services/4951-ercp.jpg",
+      "title": "Endoscopic Retrograde Cholangiopancreatography (ERCP): Stone Removal and Stenting",
+      "html": "<p>ERCP is a minimally invasive procedure that combines endoscopy, X-rays, and specialized instruments to diagnose and treat bile duct and pancreatic disorders. It involves inserting an endoscope through the mouth and into the common bile duct to remove gallstones and insert stents to improve bile flow.</p><ul><li>ERCP allows doctors to visualize and treat bile duct and pancreatic conditions through a small incision.</li><li>It is commonly used to remove gallstones that cannot be dissolved by medication.</li><li>Stents can be inserted during ERCP to keep bile ducts open and improve drainage.</li><li>ERCP is generally well-tolerated, but can cause discomfort and requires sedation.</li><li>Complications from ERCP are rare but can include bleeding, infection, and pancreatitis.</li><li>Patients may need to stay in the hospital for a short period after the procedure for observation.</li></ul>",
+      "href": "/ercp-stone-removal-and-stenting/",
+      "reverse": false
+    },
+    {
+      "label": "Endo ultrasound (need hospitalization)",
+      "icon": "fas fa-cloud",
+      "image": "/images/services/Untitled-design-72.jpg",
+      "title": "Endo Ultrasound Treatment: A Minimally Invasive Solution for Gastrointestinal Conditions",
+      "html": "<p>Endo ultrasound treatment is a revolutionary procedure that combines endoscopy with ultrasound technology to diagnose and treat gastrointestinal diseases with precision and minimal invasiveness.</p><ul><li>Visualizes the gastrointestinal tract in real-time, allowing for accurate diagnosis and intervention.</li><li>Delivers targeted therapy directly to affected areas, minimizing systemic side effects.</li><li>Provides a minimally invasive alternative to surgery for certain gastrointestinal conditions.</li><li>Can be used for both diagnostic and therapeutic purposes, including tissue sampling, drainage, and tumor ablation.</li><li>Performed by highly skilled endoscopists using specialized equipment.</li><li>Offers a safe and effective option for managing complex gastrointestinal disorders.</li></ul>",
+      "href": "/endo-ultrasound/",
+      "reverse": true
+    }
+  ]
+}

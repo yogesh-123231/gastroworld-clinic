@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Gallbladder & Pancreas Diseases – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "image": "/images/services/pancriac-1.jpg",
+      "listTitle": "effect on body part",
+      "list": [
+        "Abdominal pain",
+        "Jaundice",
+        "Digestive problems",
+        "Weight loss"
+      ],
+      "blocks": [
+        {
+          "eyebrow": "Unlocking Wellness",
+          "title": "What is Gallbladder & Pancreas Disease",
+          "text": [
+            "Gallbladder and pancreas diseases are prevalent conditions that affect the digestive system. The gallbladder is a small organ located beneath the liver that stores and concentrates bile, a fluid that aids in the digestion of fats. Gallstones, hardened deposits of bile, can form in the gallbladder, causing pain, inflammation, and obstruction of the bile ducts. Pancreatitis, an inflammation of the pancreas, can result from gallstones, alcohol abuse, or other factors. Symptoms of pancreatitis include severe abdominal pain, nausea, vomiting, and fever."
+          ]
+        },
+        {
+          "eyebrow": "",
+          "title": "",
+          "text": [
+            "Both gallbladder and pancreas diseases can lead to serious health complications if left untreated. Gallstones can cause life-threatening complications such as cholecystitis (inflammation of the gallbladder) and cholangitis (inflammation of the bile ducts). Pancreatitis can progress to severe pancreatitis, which is a medical emergency with a high mortality rate. Treatment options for gallbladder and pancreas diseases vary depending on the severity of the condition. Gallstones may be removed surgically or dissolved with medication. Pancreatitis is typically managed with supportive care, pain medication, and antibiotics. Preventing these diseases involves maintaining a healthy weight, eating a balanced diet, and avoiding excessive alcohol consumption."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "How Many",
+      "title": "Types Of Gallbladder & Pancreas Diseases",
+      "text": []
+    },
+    {
+      "type": "types",
+      "items": [
+        {
+          "icon": "flaticon-first-aid-box",
+          "title": "Cholecystitis",
+          "text": "Inflammation of the gallbladder, typically caused by gallstones blocking the bile duct. Symptoms include abdominal pain, nausea, vomiting, and fever.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical",
+          "title": "Cholelithiasis",
+          "text": "Formation of hard deposits (gallstones) in the gallbladder or bile ducts. Can cause pain, inflammation, and obstruction of bile flow.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medical-report",
+          "title": "Pancreatitis",
+          "text": "Inflammation of the pancreas, caused by conditions such as gallstones, excessive alcohol consumption, or autoimmune disorders. Symptoms include abdominal pain, nausea, vomiting, fever, and weight loss.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-virus",
+          "title": "Pancreatic Cancer",
+          "text": "A malignant tumor of the pancreas. Can cause abdominal pain, weight loss, jaundice, and diabetes.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-ct-scan",
+          "title": "Chronic Pancreatitis",
+          "text": "Long-term inflammation of the pancreas, leading to scarring and damage. Can cause abdominal pain, weight loss, malnutrition, and diabetes.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Autoimmune Pancreatitis",
+          "text": "A rare condition where the immune system attacks the pancreas, causing inflammation. Symptoms include abdominal pain, weight loss, and elevated blood glucose levels.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Your trusted destination for comprehensive care and management of gastroenterology diseases",
+      "button": "Make Appointment",
+      "href": "/appointments/"
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Solution",
+      "title": "Treatment Approaches at Gastroworld Clinic",
+      "text": []
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "icon": "flaticon-doctor-1",
+          "title": "Endoscopic Retrograde Cholangiopancreatography (ERCP)",
+          "text": "A minimally invasive procedure that involves inserting a scope through the mouth and into the bile ducts and pancreas to diagnose and treat blockages.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Cholecystectomy",
+          "text": "In Gastroworld Clinic provide surgical removal of the gallbladder, typically performed laparoscopically (through small incisions) for conditions such as gallstones or cholecystitis.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-medicine",
+          "title": "Pancreatic Surgeries",
+          "text": "At Gastroworld Clinic, you can trust that your pancreatic surgery will be performed with expertise, dedication, and a commitment to improving your quality of life.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-examination",
+          "title": "Whipple Procedure",
+          "text": "A surgical procedure that involves removing the head of the pancreas, gallbladder, and part of the stomach and small intestine, to treat pancreatic cancer.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-healthcare",
+          "title": "Endoscopic Ultrasound (EUS)",
+          "text": "A minimally invasive procedure that uses ultrasound technology to examine the gallbladder and pancreas from within, allowing for accurate diagnosis and biopsy.",
+          "href": null
+        },
+        {
+          "icon": "flaticon-health-insurance",
+          "title": "Medical Management",
+          "text": "Non-surgical treatments for conditions such as pancreatitis or chronic cholecystitis, including medications, dietary and lifestyle changes.",
+          "href": null
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "eyebrow": "Comman Queries",
+      "title": "Frequently Asked Questions",
+      "text": []
+    },
+    {
+      "type": "faq",
+      "items": [
+        {
+          "q": "What are the symptoms of gallbladder disease?",
+          "a": "<p> Symptoms include pain in the upper right abdomen, nausea, vomiting, bloating, and indigestion. </p>"
+        },
+        {
+          "q": "What causes pancreas disease?",
+          "a": "<p> Pancreas disease can be caused by factors such as pancreatitis, diabetes, cystic fibrosis, and cancer. </p>"
+        },
+        {
+          "q": "How is gallbladder disease diagnosed?",
+          "a": "<p> Gallbladder disease can be diagnosed through an ultrasound, CT scan, or MRI. </p>"
+        },
+        {
+          "q": "What is the treatment for pancreas disease?",
+          "a": "<p> Treatment for pancreas disease depends on the underlying cause and may include medication, surgery, or lifestyle changes. </p>"
+        },
+        {
+          "q": "Can gallbladder disease be prevented?",
+          "a": "<p> While not all cases of gallbladder disease can be prevented, maintaining a healthy weight, following a low-fat diet, and avoiding alcohol can reduce the risk. </p>"
+        }
+      ]
+    }
+  ]
+}

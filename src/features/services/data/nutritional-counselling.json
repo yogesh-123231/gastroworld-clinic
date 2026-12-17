@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Nutritional counselling – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "image": "/images/hero/Nutritional-Counselling.jpg",
+  "intro": {
+    "eyebrow": "What is Nutritional Counseling",
+    "title": "Nutritional Counseling: A Holistic Approach to Health",
+    "text": [
+      "At Gastroworld Clinic, we understand the vital role nutrition plays in gastrointestinal health, which is why we offer specialized nutritional counseling services to support our patients on their journey to optimal wellness. Our team of registered dietitians works closely with individuals to develop personalized nutrition plans tailored to their unique needs and goals. Whether you're managing a gastrointestinal condition such as Crohn's disease or celiac disease, or seeking guidance on weight management or dietary adjustments post-surgery, our experts are here to provide evidence-based advice and support. Through comprehensive assessments, education on mindful eating habits, and practical strategies for meal planning and behavior change, we empower our patients to make informed choices that promote digestive health and overall well-being. Trust Gastroworld Clinic to provide compassionate and expert nutritional counseling services that help you achieve your healthiest self."
+    ]
+  },
+  "heading": {
+    "eyebrow": "What We Provide",
+    "title": "Our Services",
+    "text": []
+  },
+  "tabs": [
+    {
+      "label": "Liver and pancreatic diseases diet",
+      "icon": "fas fa-carrot",
+      "image": "/images/services/Untitled-design-80.jpg",
+      "title": "Gastrointestinal Treatment Diet for Liver and Pancreatic Diseases",
+      "html": "<p>This specialized diet is designed to alleviate digestive symptoms and support the health of individuals with liver and pancreatic diseases.</p><ul><li><strong>Reduce fat intake</strong>: Limit saturated and trans fats to minimize strain on the liver and pancreas.</li><li><strong>Increase soluble fiber</strong>: Consume foods rich in soluble fiber, such as oats, beans, and fruits, to bind with cholesterol and bile acids and reduce their absorption.</li><li><strong>Choose lean protein sources</strong>: Opt for lean meats, poultry, fish, and beans to provide essential amino acids while minimizing fat intake.</li><li><strong>Limit sodium and fluid</strong>: Restricting sodium and fluid intake can help reduce swelling and fluid retention associated with liver and pancreatic diseases.</li><li><strong>Avoid alcohol and caffeine</strong>: Alcohol and caffeine can irritate the digestive tract and worsen symptoms.</li><li><strong>Eat small, frequent meals</strong>: Eating small meals more often throughout the day can reduce strain on the digestive system and improve digestion.</li></ul>",
+      "href": "/liver-and-pancreatic-diseases-diet/",
+      "reverse": false
+    },
+    {
+      "label": "Common Gastro illness diets",
+      "icon": "fab fa-nutritionix",
+      "image": "/images/services/Untitled-design-81.jpg",
+      "title": "Common Gastro Illness Diets",
+      "html": "<p>Gastrointestinal illnesses, such as stomach flu, food poisoning, and traveler's diarrhea, can cause unpleasant symptoms including nausea, vomiting, and diarrhea. While these illnesses typically resolve within a few days, following a specific diet can help alleviate symptoms and promote recovery.</p><ul><li><strong>BRAT Diet</strong>: Consists of bland foods like bananas, rice, applesauce, and toast. Helps reduce nausea and vomiting.</li><li><strong>Low-FODMAP Diet</strong>: Eliminates foods high in certain carbohydrates that can worsen digestive symptoms.</li><li><strong>Clear Liquid Diet</strong>: Includes only clear liquids like water, broth, and gelatin. Provides hydration and rest for the digestive system.</li><li><strong>Bland Diet</strong>: Similar to BRAT diet but includes additional foods like oatmeal, crackers, and yogurt. Gentle on the stomach and reduces irritation.</li><li><strong>Electrolyte-Rich Diet</strong>: Focuses on foods and drinks high in electrolytes, such as fruits, vegetables, and sports drinks. Helps replace lost fluids and electrolytes.</li><li><strong>Low-Fat, Low-Sugar Diet</strong>: Avoids foods high in fat or sugar, which can aggravate digestive symptoms.</li></ul>",
+      "href": "/common-gastro-ilness-det/",
+      "reverse": true
+    }
+  ]
+}

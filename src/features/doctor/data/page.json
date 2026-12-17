@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Dr Manoj Kolhe – Gastroworld Clinic Health Treatment",
+    "description": ""
+  },
+  "image": "/images/doctor/WhatsApp-Image-2024-05-27-at-3.56.39-PM-1-e1716809677850.jpeg",
+  "intro": {
+    "eyebrow": "\"Your Partner in Health\"",
+    "title": "Dr Manoj Kolhe",
+    "text": [
+      "Dr Manoj Kolhe is the Best Gastroenterologist,Hepatologist (LIVER SPECIALIST) and Therapeutic Endoscopist in Nigdi,Ravet,Chikhali,Pimpri Chinchwad and Pune.. His expertise is ERCP, CBD and PD stenting , Enteral stenting for esophageal, duodenal, colonic narrowing/malignancy. He has profound experience with esophageal, anorectal manometry and biofeedback therapy."
+    ]
+  },
+  "contacts": [
+    {
+      "icon": "ion ion-ios-telephone",
+      "title": "+91-7038500664",
+      "text": "",
+      "href": "tel:08048038614"
+    },
+    {
+      "icon": "ion ion-ios-email",
+      "title": "docmanojck@gmail.com",
+      "text": "",
+      "href": "mailto:docmanojck@gmail.com"
+    }
+  ],
+  "follow": "Follow Me:",
+  "experience": {
+    "eyebrow": "",
+    "title": "Personal experience",
+    "text": [
+      "Dr Manoj Kolhe is an experienced Gastroenterologist,Hepatologist (LIVER SPECIALIST) and Therapeutic Endoscopist in Nigdi,Ravet,Chikhali,Pimpri Chinchwad and Pune.. His expertise is ERCP, CBD and PD stenting , Enteral stenting for esophageal, duodenal, colonic narrowing/malignancy. He has profound experience with esophageal, anorectal manometry and biofeedback therapy. He has done his MBBS studies from prestigious institute of Seth G S Medical College,Parel,Mumbai and did speciality training in General Medicine at LIsie Medical Institution,Kochi. His Gastroenterology super speciality training was successfully completed from Sir Ganga Ram Hospital,New Delhi. He has special expertise in diagnostic and therapeutic endoultrasound, management of GI bleeding and POEM/ESD / EMR procedure."
+    ]
+  },
+  "skillsHeading": {
+    "eyebrow": "",
+    "title": "Expertise & Skills",
+    "text": [
+      "Gastroworld Clinic prides itself on a wealth of knowledge and skills honed through years of dedicated practice and continuous learning. Led by Dr. Manoj Kolhe, a distinguished Gastroenterologist, Hepatologist (LIVER SPECIALIST), and Therapeutic Endoscopist, our team is committed to delivering exceptional care to every patient who walks through our doors. With a focus on precision, innovation, and compassionate patient-centered care, Gastroworld Clinic stands as a beacon of expertise in Nigdi, Ravet, Chikhali, Pimpri Chinchwad, and Pune. Whether it's diagnosing complex gastrointestinal conditions or providing advanced therapeutic interventions, trust Gastroworld Clinic to harness its expertise and skills to promote your digestive wellness."
+    ]
+  },
+  "skills": [
+    {
+      "label": "Client Satisfaction",
+      "value": 30
+    },
+    {
+      "label": "Medic Success",
+      "value": 60
+    },
+    {
+      "label": "Client Referral",
+      "value": 90
+    }
+  ],
+  "appointmentHeading": "Book An Appointment"
+}
