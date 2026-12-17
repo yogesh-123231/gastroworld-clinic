@@ -2,6 +2,7 @@ import localFont from 'next/font/local';
 import './globals.css';
 import '@/shared/styles/icons.css';
 import Header from '@/shared/components/layout/Header';
+import PageLoader from '@/shared/components/layout/PageLoader';
 import Footer from '@/shared/components/layout/Footer';
 
 const quicksand = localFont({ src: '../../public/fonts/quicksand-var.woff2', weight: '300 700', variable: '--font-quicksand' });
@@ -17,6 +18,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${quicksand.variable} ${montserrat.variable} ${lato.variable}`}>
       <body>
+        <PageLoader />
         <Header />
         <main>{children}</main>
         <Footer />

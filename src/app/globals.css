@@ -2,6 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes loader-timeout {
+  to { visibility: hidden; }
+}
+
 @layer base {
   body { @apply bg-white font-body text-[15px] leading-[2] text-muted; }
   h1, h2, h3, h4, h5, h6 { @apply font-heading font-semibold leading-snug text-ink; }
