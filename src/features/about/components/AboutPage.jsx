@@ -12,7 +12,7 @@ function CheckItem({ icon, title, text }) {
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-band"><span className={`${icon} text-brand`} aria-hidden="true" /></span>
       <div>
         <h3 className="text-[18px] leading-9">{title}</h3>
-        {text && <p>{text}</p>}
+        {text && <p className="mobile-copy">{text}</p>}
       </div>
     </li>
   );
@@ -39,7 +39,7 @@ export default function AboutPage() {
           <div>
             <span className="max-md:block max-md:text-center font-heading text-[14px] font-bold uppercase text-brand">{specialist.eyebrow}</span>
             <h2 className="max-md:text-center mb-4 text-[30px] text-white">{specialist.title}</h2>
-            {specialist.text.map((t) => <p key={t} className="mb-6">{t}</p>)}
+            {specialist.text.map((t) => <p key={t} className="mobile-copy mb-6">{t}</p>)}
             <Button href="/dr-manoj-kolhe/">{specialist.button}</Button>
           </div>
         </div>

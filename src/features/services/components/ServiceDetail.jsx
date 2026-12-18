@@ -1,5 +1,5 @@
 import Reveal from '@/shared/components/ui/Reveal';
-import Image from 'next/image';
+import ServiceImage from './ServiceImage';
 import PageBanner from '@/shared/components/layout/PageBanner';
 import Accordion from '@/shared/components/ui/Accordion';
 import Button from '@/shared/components/ui/Button';
@@ -11,7 +11,7 @@ function Intro({ image, listTitle, list, blocks }, name) {
   return (
     <div className="wrap grid items-start gap-6 md:gap-10 py-10 md:py-16 lg:grid-cols-[2fr_3fr]">
       <div>
-        {image && <Reveal direction="left"><Image src={image} alt={name} width={800} height={800} priority className="h-auto w-full rounded-[3px]" /></Reveal>}
+        {image && <Reveal direction="left"><ServiceImage src={image} alt={name} priority className="h-auto w-full rounded-[3px]" /></Reveal>}
         {list.length > 0 && (
           <div className="mt-6 max-md:px-2">
             {listTitle && <h2 className="max-md:text-center mb-3 text-[20px] text-brand">{listTitle}</h2>}
@@ -21,7 +21,7 @@ function Intro({ image, listTitle, list, blocks }, name) {
           </div>
         )}
       </div>
-      <div>{blocks.map((b, i) => <Reveal direction="right" key={i}><SectionHeading {...b} className="max-md:[&>p]:px-2" /></Reveal>)}</div>
+      <div>{blocks.map((b, i) => <Reveal direction="right" key={i}><SectionHeading {...b} /></Reveal>)}</div>
     </div>
   );
 }
@@ -36,19 +36,19 @@ export default function ServiceDetail({ data, name }) {
           case 'intro':
             return <div key={i}>{Intro(section, name)}</div>;
           case 'heading':
-            return <div key={i} className="wrap pt-9 md:pt-14"><SectionHeading {...section} center className="max-md:[&>p]:px-2" /></div>;
+            return <div key={i} className="wrap pt-9 md:pt-14"><SectionHeading {...section} center /></div>;
           case 'text':
-            return <div key={i} className="wrap rich max-md:px-6 max-md:[&_h2]:text-center max-md:[&_h3]:text-center py-4" dangerouslySetInnerHTML={{ __html: section.html }} />;
+            return <div key={i} className="wrap rich max-md:[&_h2]:text-center max-md:[&_h3]:text-center py-4" dangerouslySetInnerHTML={{ __html: section.html }} />;
           case 'button':
             return <div key={i} className="wrap py-6 text-center"><Button href={section.href}>{section.label}</Button></div>;
           case 'types':
             return (
               <div key={i} className="wrap grid gap-5 md:gap-8 pb-10 md:pb-16 pt-5 md:pt-8 md:grid-cols-2 lg:grid-cols-3">
                 {section.items.map((item) => (
-                  <div key={item.title} className="service-type max-md:px-2">
+                  <div key={item.title} className="service-type">
                     <h3 className="mb-3 text-[20px] text-brand">{item.title}</h3>
                     <span className={`${item.icon} mb-3 block text-[40px] leading-none text-link`} aria-hidden="true" />
-                    <p>{item.text}</p>
+                    <p className="mobile-copy">{item.text}</p>
                   </div>
                 ))}
               </div>

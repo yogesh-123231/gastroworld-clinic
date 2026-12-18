@@ -1,3 +1,4 @@
+import TouchCards from '@/shared/components/ui/TouchCards';
 import localFont from 'next/font/local';
 import './globals.css';
 import '@/shared/styles/icons.css';
@@ -18,6 +19,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${quicksand.variable} ${montserrat.variable} ${lato.variable}`}>
       <body>
+        <TouchCards />
         <PageLoader />
         <Header />
         <main>{children}</main>

@@ -30,15 +30,15 @@ export default function StatsBand() {
   }, []);
 
   return (
-    <section ref={band} className="bg-brand py-6 md:py-10 text-white">
-      <div className="wrap-wide grid grid-cols-1 gap-y-8 md:grid-cols-2 md:gap-y-10 lg:grid-cols-4">
+    <section ref={band} className="bg-brand py-8 md:py-10 text-white">
+      <div className="wrap-wide grid grid-cols-1 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
         {stats.map((s) => (
           <div key={s.label} className="max-md:flex max-md:flex-col max-md:items-center max-md:text-center md:border-l border-white/20 md:pl-11">
-            <span className="mb-3 flex h-14 w-14 md:mb-4 md:h-[100px] md:w-[100px] items-center justify-center bg-white/10">
-              <span className={`${s.icon} text-[30px] md:text-[52px]`} aria-hidden="true" />
+            <span className="mb-4 flex h-16 w-16 md:h-[100px] md:w-[100px] items-center justify-center bg-white/10">
+              <span className={`${s.icon} text-[36px] md:text-[52px]`} aria-hidden="true" />
             </span>
-            <p className="font-heading max-md:whitespace-nowrap text-[34px] md:text-[48px] font-bold leading-none">{Math.floor(Number(s.value) * progress)}<span className="ml-1 text-[26px] md:text-[36px]">{s.suffix}</span></p>
-            <p className="mt-2 font-heading text-[12px] md:text-[14px] font-bold uppercase">{s.label}</p>
+            <p className="font-heading max-md:whitespace-nowrap text-[42px] md:text-[48px] font-bold leading-none">{Math.floor(Number(s.value) * progress)}<span className="ml-1 text-[30px] md:text-[36px]">{s.suffix}</span></p>
+            <p className="mt-2 max-md:mt-3 max-md:leading-snug font-heading text-[15px] md:text-[14px] font-bold uppercase">{s.label}</p>
           </div>
         ))}
       </div>

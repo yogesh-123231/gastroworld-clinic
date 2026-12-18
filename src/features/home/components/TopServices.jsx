@@ -12,7 +12,7 @@ export default function TopServices({ heading, services }) {
             <div key={s.title} className="px-8 py-10 service-card rounded-[3px] lg:px-[52px]">
               <span className={`${s.icon} mb-6 block text-[64px] leading-none text-link`} aria-hidden="true" />
               <h3 className="mb-2 text-[24px]">{s.title}</h3>
-              <p className="mb-6">{s.text}</p>
+              <p className="mobile-copy mb-6">{s.text}</p>
               <Link href={s.href} className="inline-flex items-center gap-2 font-heading text-[14px] font-bold uppercase text-link">
                 Read More <span className="ion-plus-round text-[11px]" aria-hidden="true" />
               </Link>

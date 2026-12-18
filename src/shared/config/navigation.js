@@ -1,3 +1,5 @@
+export const SHOW_BLOG = false;
+
 export const NAV = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about-us/', children: [{ label: 'Dr Manoj Kolhe', href: '/dr-manoj-kolhe/' }] },
@@ -16,7 +18,7 @@ export const NAV = [
       ['Liver and pancreatic diseases diet', '/liver-and-pancreatic-diseases-diet/'], ['Common Gastro illness diet', '/common-gastro-ilness-det/']].map(([label, href]) => ({ label, href })) },
   ] },
   { label: 'Case studies', href: '/case-studies/' },
-  { label: 'Blogs', href: '/blogs/' },
+  ...(SHOW_BLOG ? [{ label: 'Blogs', href: '/blogs/' }] : []),
   { label: 'FAQ', href: '/faq/' },
   { label: 'Contact Us', href: '/contact-us/' },
 ];

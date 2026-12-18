@@ -1,3 +1,4 @@
+import { SHOW_BLOG } from '@/shared/config/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import { SITE } from '@/shared/config/site';
@@ -5,7 +6,7 @@ import SubscribeForm from '@/features/newsletter/components/SubscribeForm';
 
 const LINKS = [
   [['Home', '/'], ['About Us', '/about-us/'], ['Services', '/our-services/']],
-  [['Case Studies', '/case-studies/'], ['Blog', '/blogs/'], ['Contact Us', '/contact-us/']],
+  [['Case Studies', '/case-studies/'], ...(SHOW_BLOG ? [['Blog', '/blogs/']] : []), ['Contact Us', '/contact-us/']],
 ];
 
 export default function Footer() {
@@ -15,7 +16,7 @@ export default function Footer() {
         <div className="wrap-wide grid gap-12 md:grid-cols-3">
           <div>
             <Image src="/images/brand/logo.webp" alt="Gastroworld Clinic" width={180} height={42} className="mb-8 h-auto w-[180px]" />
-            <p className="leading-[1.75]">“Gastroworld Clinic offers comprehensive digestive health solutions with expertise and compassion. Trust us to guide you towards optimal wellness and comfort.”</p>
+            <p className="mobile-copy leading-[1.75]">“Gastroworld Clinic offers comprehensive digestive health solutions with expertise and compassion. Trust us to guide you towards optimal wellness and comfort.”</p>
             <ul className="mt-10 flex gap-3">
               {SITE.social.map((s) => (
                 <li key={s.label}>

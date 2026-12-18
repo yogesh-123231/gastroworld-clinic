@@ -22,7 +22,7 @@ export default function CaseStudyDetail() {
             {/* TODO(client): this project info is placeholder text on the live site. */}
             <div>
               <h2 className="max-md:text-center mb-3 text-[24px]">{data.infoTitle}</h2>
-              <p className="mb-4 max-md:text-center">{data.infoText}</p>
+              <p className="mobile-copy mb-4">{data.infoText}</p>
               <dl className="space-y-3">
                 {data.info.map((row) => (
                   <div key={row.label}><dt className="font-heading text-[18px] font-semibold text-ink">{row.label}</dt><dd>{row.value}</dd></div>
@@ -31,7 +31,7 @@ export default function CaseStudyDetail() {
             </div>
           </div>
           <h2 className="max-md:text-center mb-4 mt-8 md:mt-12 text-[24px]">{data.title}</h2>
-          {data.body.map((html) => <div key={html} className="rich" dangerouslySetInnerHTML={{ __html: html }} />)}
+          {data.body.map((html) => <div key={html} className="rich mobile-copy max-md:mb-4" dangerouslySetInnerHTML={{ __html: html }} />)}
         </div>
       </article>
       <StatsBand />

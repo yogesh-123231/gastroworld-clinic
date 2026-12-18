@@ -1,17 +1,62 @@
-import nodemailer from 'nodemailer';
-const esc = (s) => String(s ?? '').replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]));
-const okEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e || '');
-export async function handle(req, { required, subject }) {
-  let d; try { d = await req.json(); } catch { return Response.json({ ok: false, error: 'Invalid request.' }, { status: 400 }); }
-  if (d.website) return Response.json({ ok: true }); // honeypot: silently drop bots
-  for (const k of required) if (!String(d[k] || '').trim()) return Response.json({ ok: false, error: 'Please fill all required fields.' }, { status: 400 });
-  if (d.email && !okEmail(d.email)) return Response.json({ ok: false, error: 'Please enter a valid email address.' }, { status: 400 });
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, MAIL_TO, MAIL_FROM } = process.env;
-  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !MAIL_TO) return Response.json({ ok: false, error: 'Email service is not configured. Please call us instead.' }, { status: 503 });
+import { validateForm } from './formValidation';
+
+const subjects = {
+  homepage: 'Homepage Enquiry',
+  contact: 'Contact Enquiry',
+  appointment: 'Appointment Request',
+  subscribe: 'Newsletter Subscription Request',
+};
+
+const fail = (status, error = 'Unable to send right now. Please try again later.') =>
+  Response.json({ ok: false, error }, { status });
+
+async function readBody(request) {
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder('utf-8', { fatal: true });
+  let text = '';
+  let size = 0;
+  while (true) {
+    const { value, done } = await reader.read();
+    if (done) return JSON.parse(text + decoder.decode());
+    size += value.byteLength;
+    if (size > 8192) {
+      await reader.cancel();
+      throw new RangeError();
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+}
+
+// Free Web3Forms submissions must originate in the browser. Only return
+// approved fields. In particular, never forward clinical free text.
+export async function handle(request, type) {
+  const origin = request.headers.get('origin');
+  if (!origin || !URL.canParse(origin) || new URL(origin).host !== request.headers.get('host') ||
+      request.headers.get('sec-fetch-site') === 'cross-site') return fail(403);
+  if (request.headers.get('content-type')?.split(';')[0] !== 'application/json') return fail(415);
+  let data;
   try {
-    const t = nodemailer.createTransport({ host: SMTP_HOST, port: Number(SMTP_PORT || 587), secure: Number(SMTP_PORT) === 465, auth: { user: SMTP_USER, pass: SMTP_PASS } });
-    const rows = Object.entries(d).filter(([k]) => k !== 'website').map(([k, v]) => `<p><b>${esc(k)}:</b> ${esc(v)}</p>`).join('');
-    await t.sendMail({ from: MAIL_FROM || SMTP_USER, to: MAIL_TO, replyTo: okEmail(d.email) ? d.email : undefined, subject, html: rows });
-    return Response.json({ ok: true });
-  } catch { return Response.json({ ok: false, error: 'Message could not be sent. Please try again later.' }, { status: 502 }); }
+    data = await readBody(request);
+  } catch (error) {
+    return fail(error instanceof RangeError ? 413 : 400);
+  }
+  const error = validateForm(type, data);
+  if (error) return fail(400, error);
+  if (!process.env.WEB3FORMS_ACCESS_KEY) return fail(503);
+
+  const source = type === 'contact' && data.source === 'homepage' ? 'homepage' : type;
+  const payload = {
+    subject: 'GastroWorld Clinic - New ' + subjects[source],
+    from_name: 'GastroWorld Clinic Website',
+    'Form Source': subjects[source],
+    email: data.email.trim(),
+    botcheck: false,
+  };
+  if (data.name) payload[type === 'appointment' ? 'Patient Name' : 'Name'] = data.name.trim();
+  if (data.phone?.trim()) payload.Phone = data.phone.trim();
+  if (type === 'appointment') {
+    payload['Preferred Date'] = data.date;
+    if (data.hours) payload['Preferred Time'] = data.hours + ':' + data.minutes.padStart(2, '0') + ' ' + data.ampm;
+  }
+  return Response.json({ ok: true, payload }, { headers: { 'Cache-Control': 'no-store' } });
 }

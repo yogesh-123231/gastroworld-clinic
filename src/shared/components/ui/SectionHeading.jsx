@@ -4,7 +4,7 @@ export default function SectionHeading({ eyebrow, title, text = [], center = fal
     <div className={`${center ? 'mx-auto max-w-3xl text-center' : 'max-md:text-center'} ${className}`}>
       {eyebrow && <span className={`mb-4 inline-block rounded-[3px] px-2 py-1 font-heading text-[14px] font-bold uppercase leading-tight text-brand ${tones[tone]}`}>{eyebrow}</span>}
       {title && <Tag className="mb-4 text-[26px] md:text-[30px]">{title}</Tag>}
-      {text.map((t) => <p key={t} className={`mb-4 ${center ? '' : 'max-md:text-left'}`}>{t}</p>)}
+      {text.map((t) => <p key={t} className="mobile-copy mb-4">{t}</p>)}
     </div>
   );
 }

@@ -7,10 +7,10 @@
 }
 
 .service-card { transition: background-color .5s ease; }
-.service-card:hover { background-color: #2490EB; }
-.service-card:hover, .service-card:hover :is(h3, a, span) { color: white; }
+.service-card.is-touch-active { background-color: #2490EB; }
+.service-card.is-touch-active, .service-card.is-touch-active :is(h3, a, span) { color: white; }
 .service-card > span, .service-type > span { transition: transform .5s ease, color .5s ease; }
-.service-card:hover > span, .service-type:hover > span { transform: rotateY(180deg); }
+.service-card.is-touch-active > span, .service-type.is-touch-active > span { transform: rotateY(180deg); }
 
 .case-card img { transform: scale(1.1); transition: transform .5s ease-in-out; }
 .case-card > span { transition: opacity .5s ease-in-out; }
@@ -18,9 +18,9 @@
 .case-plus > span { transition: background-color .5s ease-in-out; }
 .case-card > div { transition: bottom .5s ease-in-out, opacity .5s ease-in-out; }
 .case-card h3 { transition: color .5s ease-in-out; }
-.case-card:hover img { transform: scale(1.2); }
-.case-card:hover > span:first-of-type { opacity: .2; }
-.case-card:hover .case-plus { opacity: 1; }
+.case-card.is-touch-active img { transform: scale(1.2); }
+.case-card.is-touch-active > span:first-of-type { opacity: .2; }
+
 .case-card:is(:hover, :focus-visible) > div { bottom: 30px; opacity: 1; }
 @media (hover: none) {
   .case-card > div { bottom: 30px; opacity: 1; }
@@ -31,9 +31,22 @@
   to { transform: translateY(-4px); }
 }
 .contact-box { transition: transform .3s ease-out; }
-.contact-box:hover {
+.contact-box.is-touch-active {
   transform: translateY(-8px);
   animation: contact-bob 1.5s ease-in-out .3s infinite alternate;
+}
+
+@media (min-width: 768px), (hover: hover) and (pointer: fine) {
+  .service-card:hover { background-color: #2490EB; }
+  .service-card:hover, .service-card:hover :is(h3, a, span) { color: white; }
+  .service-card:hover > span, .service-type:hover > span { transform: rotateY(180deg); }
+  .case-card:hover img { transform: scale(1.2); }
+  .case-card:hover > span:first-of-type { opacity: .2; }
+  .case-card:hover .case-plus { opacity: 1; }
+  .contact-box:hover {
+    transform: translateY(-8px);
+    animation: contact-bob 1.5s ease-in-out .3s infinite alternate;
+  }
 }
 
 @layer base {
@@ -53,4 +66,34 @@
   .rich strong { @apply font-semibold text-head; }
   .rich h2, .rich h3, .rich h4, .rich h5 { @apply mb-3 mt-5 text-[20px]; }
   .rich a { @apply text-link; }
+}
+
+@media (width < 768px) {
+  .mobile-copy, .rich p, .rich li {
+    text-align: justify;
+    text-align-last: left;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    line-height: 1.75;
+  }
+
+  .review-track {
+    height: var(--review-height, auto);
+    align-content: start;
+    overflow: clip;
+  }
+  .review-track figure[aria-hidden="true"] { position: absolute; inset-inline: 0; }
+  .case-card.is-touch-active h3 { color: #2490EB; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .review-track { transition: height .5s ease; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :is(.service-card, .service-type, .case-card, .contact-box, .icon-card, .doctor-card),
+    :is(.service-card, .service-type, .case-card, .contact-box, .icon-card, .doctor-card) *,
+    .doctor-card *::before, .review-track figure {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
 }

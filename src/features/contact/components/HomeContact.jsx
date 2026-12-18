@@ -22,7 +22,7 @@ export default function HomeContact({ heading }) {
             ))}
           </ul>
         </div>
-        <div className="bg-soft p-6 md:p-10"><ContactForm /></div>
+        <div className="bg-soft p-6 md:p-10"><ContactForm source="homepage" /></div>
       </div>
     </section>
   );
