@@ -5,7 +5,7 @@ export default function CaseStudiesPage() {
   return (
     <>
       <PageBanner title="Case Studies" />
-      <section className="py-16"><div className="wrap"><CaseStudyGrid /></div></section>
+      <section className="py-10 md:py-16"><div className="wrap"><CaseStudyGrid /></div></section>
     </>
   );
 }

@@ -4,11 +4,11 @@ import items from '../data/home-contact.json';
 
 export default function HomeContact({ heading }) {
   return (
-    <section className="py-16">
-      <div className="mx-auto grid w-full max-w-[1192px] gap-12 px-[15px] lg:grid-cols-2">
+    <section className="py-10 md:py-16">
+      <div className="mx-auto grid w-full max-w-[1192px] gap-8 md:gap-12 px-[15px] lg:grid-cols-2">
         <div>
-          <SectionHeading {...heading} />
-          <ul className="mt-12 space-y-10">
+          <SectionHeading {...heading} className="max-md:[&>p]:text-center" />
+          <ul className="mt-8 md:mt-12 space-y-6 md:space-y-10">
             {items.map((item) => (
               <li key={item.title} className="flex gap-5">
                 <span className="flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full bg-white shadow-card">

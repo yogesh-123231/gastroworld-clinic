@@ -23,29 +23,29 @@ export default function AboutPage() {
   return (
     <>
       <PageBanner title="About Us" />
-      <section className="py-16">
-        <div className="wrap grid items-center gap-10 lg:grid-cols-2">
+      <section className="py-10 md:py-16">
+        <div className="wrap grid items-center gap-6 md:gap-10 lg:grid-cols-2">
           <Reveal direction="left"><Image src={data.introImage} alt="Dr Manoj Kolhe performing an endoscopy" width={700} height={1170} className="h-auto w-full rounded-[3px]" /></Reveal>
           <div>
             <SectionHeading {...data.intro} />
             <SectionHeading {...data.introMore} />
-            <ul className="mt-6 grid gap-4 sm:grid-cols-2">{data.highlights.map((h) => <CheckItem key={h.title} {...h} />)}</ul>
+            <ul className="mt-6 grid gap-4 md:grid-cols-2">{data.highlights.map((h) => <CheckItem key={h.title} {...h} />)}</ul>
           </div>
         </div>
       </section>
-      <section className="bg-slate py-16 text-white/80">
-        <div className="wrap grid items-center gap-10 lg:grid-cols-2">
+      <section className="bg-slate py-10 md:py-16 text-white/80">
+        <div className="wrap grid items-center gap-6 md:gap-10 lg:grid-cols-2">
           <Reveal direction="right"><Image src={specialist.image} alt={specialist.title} width={900} height={730} className="h-auto w-full rounded-[3px]" /></Reveal>
           <div>
-            <span className="font-heading text-[14px] font-bold uppercase text-brand">{specialist.eyebrow}</span>
-            <h2 className="mb-4 text-[30px] text-white">{specialist.title}</h2>
+            <span className="max-md:block max-md:text-center font-heading text-[14px] font-bold uppercase text-brand">{specialist.eyebrow}</span>
+            <h2 className="max-md:text-center mb-4 text-[30px] text-white">{specialist.title}</h2>
             {specialist.text.map((t) => <p key={t} className="mb-6">{t}</p>)}
             <Button href="/dr-manoj-kolhe/">{specialist.button}</Button>
           </div>
         </div>
       </section>
-      <section className="py-16">
-        <div className="wrap grid items-center gap-10 lg:grid-cols-2">
+      <section className="py-10 md:py-16">
+        <div className="wrap grid items-center gap-6 md:gap-10 lg:grid-cols-2">
           <div>
             <SectionHeading {...data.story} />
             <ul className="mt-6 space-y-5">{data.values.map((v) => <CheckItem key={v.title} {...v} />)}</ul>

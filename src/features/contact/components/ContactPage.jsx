@@ -8,7 +8,7 @@ export default function ContactPage() {
   return (
     <>
       <PageBanner title="Contact Us" />
-      <section className="py-16">
+      <section className="py-10 md:py-16">
         <div className="wrap">
           <SectionHeading {...data.heading} as="h2" center />
           {/* TODO(client): this address differs from the one on the home page. Please confirm. */}
@@ -21,7 +21,7 @@ export default function ContactPage() {
               </div>
             ))}
           </div>
-          <div className="mx-auto mt-14 max-w-[650px] p-8 shadow-card">
+          <div className="mx-auto mt-9 md:mt-14 max-w-[650px] p-8 shadow-card">
             <SectionHeading {...data.formHeading} center className="mb-6" />
             <ContactForm />
           </div>

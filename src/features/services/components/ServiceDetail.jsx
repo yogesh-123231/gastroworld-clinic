@@ -9,12 +9,12 @@ import SectionHeading from '@/shared/components/ui/SectionHeading';
 
 function Intro({ image, listTitle, list, blocks }, name) {
   return (
-    <div className="wrap grid items-start gap-10 py-16 lg:grid-cols-[2fr_3fr]">
+    <div className="wrap grid items-start gap-6 md:gap-10 py-10 md:py-16 lg:grid-cols-[2fr_3fr]">
       <div>
         {image && <Reveal direction="left"><Image src={image} alt={name} width={800} height={800} priority className="h-auto w-full rounded-[3px]" /></Reveal>}
         {list.length > 0 && (
           <div className="mt-6">
-            {listTitle && <h2 className="mb-3 text-[20px] text-brand">{listTitle}</h2>}
+            {listTitle && <h2 className="max-md:text-center mb-3 text-[20px] text-brand">{listTitle}</h2>}
             <ul className="space-y-2">
               {list.map((item) => <li key={item} className="flex gap-3"><span aria-hidden="true" className="text-brand">☛</span>{item}</li>)}
             </ul>
@@ -36,14 +36,14 @@ export default function ServiceDetail({ data, name }) {
           case 'intro':
             return <div key={i}>{Intro(section, name)}</div>;
           case 'heading':
-            return <div key={i} className="wrap pt-14"><SectionHeading {...section} center /></div>;
+            return <div key={i} className="wrap pt-9 md:pt-14"><SectionHeading {...section} center /></div>;
           case 'text':
-            return <div key={i} className="wrap rich py-4" dangerouslySetInnerHTML={{ __html: section.html }} />;
+            return <div key={i} className="wrap rich max-md:[&_h2]:text-center max-md:[&_h3]:text-center py-4" dangerouslySetInnerHTML={{ __html: section.html }} />;
           case 'button':
             return <div key={i} className="wrap py-6 text-center"><Button href={section.href}>{section.label}</Button></div>;
           case 'types':
             return (
-              <div key={i} className="wrap grid gap-8 pb-16 pt-8 md:grid-cols-2 lg:grid-cols-3">
+              <div key={i} className="wrap grid gap-5 md:gap-8 pb-10 md:pb-16 pt-5 md:pt-8 md:grid-cols-2 lg:grid-cols-3">
                 {section.items.map((item) => (
                   <div key={item.title} className="service-type">
                     <h3 className="mb-3 text-[20px] text-brand">{item.title}</h3>
@@ -57,12 +57,12 @@ export default function ServiceDetail({ data, name }) {
             return <CtaBand key={i} title={section.title} button={section.button} href={section.href} />;
           case 'cards':
             return (
-              <div key={i} className="wrap grid gap-6 py-8 md:grid-cols-2 lg:grid-cols-3">
+              <div key={i} className="wrap grid gap-6 py-5 md:py-8 md:grid-cols-2 lg:grid-cols-3">
                 {section.items.map((item) => <IconCard key={item.title} {...item} />)}
               </div>
             );
           case 'faq':
-            return <div key={i} className="wrap pb-16 pt-6"><Accordion items={section.items} /></div>;
+            return <div key={i} className="wrap pb-10 md:pb-16 pt-6"><Accordion items={section.items} /></div>;
           default:
             return null;
         }

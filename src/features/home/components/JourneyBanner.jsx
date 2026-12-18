@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export default function JourneyBanner({ title, text, button, image }) {
   return (
-    <section className="relative my-[50px] overflow-hidden py-[90px] lg:min-h-[488px]">
+    <section className="relative my-8 md:my-[50px] overflow-hidden py-14 md:py-[90px] lg:min-h-[488px]">
       <Image src={image} alt="" fill sizes="100vw" className="object-cover object-[75%_center]" />
       <div className="absolute inset-0 bg-white/60 lg:hidden" />
       <div className="relative mx-auto w-full max-w-[1440px] px-[15px]">

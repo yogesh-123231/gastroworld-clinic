@@ -4,7 +4,7 @@ export default function BlogsPage() {
   return (
     <>
       <PageBanner title="Blogs" />
-      <div className="py-32" />
+      <div className="py-20 md:py-32" />
     </>
   );
 }

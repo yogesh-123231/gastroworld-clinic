@@ -8,7 +8,7 @@ export default function SearchPage({ query }) {
   return (
     <>
       <PageBanner title="Search" />
-      <div className="wrap py-16">
+      <div className="wrap py-10 md:py-16">
         {!q && <p>Type a word in the search box.</p>}
         {q && hits.length === 0 && <p>No results found.</p>}
         <ul className="space-y-2">{hits.map(([slug, s]) => <li key={slug}><Link href={`/${slug}/`} className="text-link">{s.name}</Link></li>)}</ul>

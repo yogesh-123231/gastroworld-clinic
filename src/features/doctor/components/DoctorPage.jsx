@@ -11,8 +11,8 @@ export default function DoctorPage() {
   return (
     <>
       <PageBanner title="Dr Manoj Kolhe" />
-      <section className="bg-soft py-16">
-        <div className="wrap grid items-center gap-10 lg:grid-cols-[2fr_3fr]">
+      <section className="bg-soft py-10 md:py-16">
+        <div className="wrap grid items-center gap-6 md:gap-10 lg:grid-cols-[2fr_3fr]">
           <Reveal direction="left"><Image src={data.image} alt="Dr Manoj Kolhe" width={700} height={780} priority className="h-auto w-full rounded-[3px]" /></Reveal>
           <Reveal direction="right">
             <SectionHeading {...data.intro} />
@@ -33,17 +33,17 @@ export default function DoctorPage() {
           </Reveal>
         </div>
       </section>
-      <section className="py-16">
+      <section className="py-10 md:py-16">
         <div className="wrap">
           <SectionHeading {...data.experience} />
-          <div className="mt-10 grid gap-12 lg:grid-cols-2">
+          <div className="mt-6 md:mt-10 grid gap-8 md:gap-12 lg:grid-cols-2">
             <div>
               <SectionHeading {...data.skillsHeading} />
               {/* TODO(client): these percentages look like theme filler on the live site. Please confirm. */}
               <SkillBars skills={data.skills} />
             </div>
             <div>
-              <h2 className="mb-5 text-[26px] md:text-[30px]">{data.appointmentHeading}</h2>
+              <h2 className="max-md:text-center mb-5 text-[26px] md:text-[30px]">{data.appointmentHeading}</h2>
               <AppointmentForm />
             </div>
           </div>

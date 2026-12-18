@@ -11,9 +11,9 @@ export default function FaqPage() {
   return (
     <>
       <PageBanner title="FAQ" />
-      <section className="py-16">
+      <section className="py-10 md:py-16">
         <Reveal direction="right" className="wrap">
-          <SectionHeading {...data.heading} center className="mb-10" />
+          <SectionHeading {...data.heading} center className="mb-6 md:mb-10" />
           <Accordion items={data.items} />
         </Reveal>
       </section>
