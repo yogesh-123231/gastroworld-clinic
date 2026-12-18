@@ -21,7 +21,7 @@ export default function ServiceTabs({ tabs }) {
             {tab.image && <Image src={tab.image} alt={tab.title} width={800} height={800} className={`h-auto w-full rounded-[3px] ${tab.reverse ? 'lg:order-2' : ''}`} />}
             <div>
               <h3 className="max-md:text-center mb-4 text-[26px]">{tab.title}</h3>
-              <div className="rich" dangerouslySetInnerHTML={{ __html: tab.html }} />
+              <div className="rich max-md:px-2" dangerouslySetInnerHTML={{ __html: tab.html }} />
               {tab.href && <Button href={tab.href} className="mt-4">Read More</Button>}
             </div>
           </div>
